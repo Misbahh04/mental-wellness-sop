@@ -1,0 +1,170 @@
+# Source registry: the single source of truth for every document the pipeline may cite.
+# Every entry was fetched live on 2026-12-10 unless `verification` says otherwise.
+# sha256 = hash of the local file the corpus was built from. `sop sources verify` recomputes it;
+# `sop sources verify --live` re-downloads from `url` and compares.
+#
+# authority_tier: 1 = statute / binding judgment, 2 = national government policy or regulator,
+#                 3 = government service page / international guidance, 4 = institutional (SYNTHETIC)
+# status: current | superseded | draft     jurisdiction: IN | GLOBAL | IN-SYNTH | <other>
+version: 1
+accessed: "2026-12-10"
+sources:
+  - id: MHCA-2017
+    title: "The Mental Healthcare Act, 2017 (Act No. 10 of 2017)"
+    issuer: "Ministry of Law and Justice (Legislative Department), Government of India; Gazette of India Extraordinary, 7 April 2017"
+    doc_type: statute
+    authority_tier: 1
+    jurisdiction: IN
+    date: "2017-04-07"
+    url: "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-mental-healthcare-act,-2017.pdf"
+    local_file: sources/raw/mhca_2017.pdf
+    sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+    status: current
+    verification: verified_live
+    key_provisions:
+      - {anchor: "s.18(1)", page: 9, summary: "Right to access mental healthcare from services run or funded by the appropriate Government"}
+      - {anchor: "s.23(1)", page: 13, summary: "Right to confidentiality of mental health information"}
+      - {anchor: "s.94", page: 38-39, summary: "Emergency treatment, incl. transport to nearest mental health establishment; limited to 72 hours"}
+      - {anchor: "s.100(1)", page: 41, summary: "Duties of the officer in charge of a police station"}
+      - {anchor: "s.115(1)-(2)", page: 46, summary: "Presumption of severe stress for attempted suicide; Government duty of care and rehabilitation"}
+    notes: "Gazette text mirrored by PRS Legislative Research. Page numbers are PDF page indices of this file."
+
+  - id: SC-SAHA-2025
+    title: "Sukdeb Saha v. State of Andhra Pradesh, Criminal Appeal arising from SLP (Crl.) Diary No. 18489/2024, Judgment dated 25 July 2025"
+    issuer: "Supreme Court of India"
+    doc_type: judgment
+    authority_tier: 1
+    jurisdiction: IN
+    date: "2025-07-25"
+    url: "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Judgement_25-Jul-2025.pdf"
+    local_file: sources/raw/sc_sukdeb_saha_2025.pdf
+    sha256: 44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb
+    status: current
+    verification: verified_live
+    key_provisions:
+      - {anchor: "para 35, Guideline I", page: 51, summary: "Uniform mental health policy for all educational institutions"}
+      - {anchor: "para 35, Guideline II", page: 51, summary: "Institutions with 100+ students: at least one qualified counsellor/psychologist/social worker"}
+      - {anchor: "para 35, Guideline V", page: 52, summary: "Written protocols for immediate referral; display Tele-MANAS and helplines"}
+      - {anchor: "para 35, Guideline VI", page: 53, summary: "Mandatory staff training at least twice a year (PFA, warning signs, self-harm response, referral)"}
+      - {anchor: "para 35, Guideline VIII", page: 53, summary: "Confidential reporting mechanisms; immediate referral; institutional culpability"}
+      - {anchor: "para 35, Guideline X", page: 55, summary: "Anonymised records and annual report to regulator"}
+      - {anchor: "para 35, Guideline XIV", page: 57, summary: "Tamper-proof fans; restrict access to rooftops/balconies (residential)"}
+    notes: "Interim guidelines under Article 32; binding under Article 141 until legislation."
+
+  - id: NSPS-2022
+    title: "National Suicide Prevention Strategy (2022)"
+    issuer: "Ministry of Health and Family Welfare, Government of India"
+    doc_type: strategy
+    authority_tier: 2
+    jurisdiction: IN
+    date: "2022-11-21"
+    url: "https://cdnbbsr.s3waas.gov.in/s3bc88bb2c377261b0336312714b96fcfd/uploads/2025/04/20250507983470082.pdf"
+    local_file: sources/raw/nsps_2022.pdf
+    sha256: 28bc19a396b114b0ec38558f80f238e568ea07b88ebfcbec3bb82cf54d1f9df2
+    status: current
+    verification: verified_live
+    key_provisions:
+      - {anchor: "Goal", page: 19, summary: "Reduce suicide mortality by 10% by 2030"}
+    notes: "Publication date is the public release date; the PDF itself carries no day-level date. Hosted on a GoI S3WaaS site."
+
+  - id: DPDP-2023
+    title: "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023)"
+    issuer: "Ministry of Law and Justice, Government of India (published by MeitY)"
+    doc_type: statute
+    authority_tier: 1
+    jurisdiction: IN
+    date: "2023-08-11"
+    url: "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    local_file: sources/raw/dpdp_2023.pdf
+    sha256: 4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15
+    status: current
+    verification: verified_live
+    key_provisions:
+      - {anchor: "s.7(f)", page: 7, summary: "Legitimate use: responding to a medical emergency involving a threat to life or immediate threat to health"}
+    notes: "Commencement of individual provisions depends on DPDP Rules notification; the SOP treats s.7(f) as the governing basis but flags commencement for legal review."
+
+  - id: UGC-MH-POLICY
+    title: "UGC Guidelines on Uniform Policy on Mental Health & Well-Being for Higher Educational Institutions"
+    issuer: "University Grants Commission (approved in its 594th meeting)"
+    doc_type: regulator_guideline
+    authority_tier: 2
+    jurisdiction: IN
+    date: "2026-01-13"
+    url: "https://www.ugc.gov.in/pdfnews/0632835_Uniform-Policy-on-Mental-Health-and-Well-Being-for-HEI.pdf"
+    local_file: sources/raw/ugc_uniform_mh_policy.pdf
+    sha256: 3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a
+    status: current
+    verification: verified_live
+    notes: "Document verified live. Circulation date 13 Jan 2026 (F. No. 8-8/2025(ARC-MISC-Saha/A)) is taken from a secondary listing because the circular PDF is a scanned image: treat the day-level date as UNVERIFIED."
+
+  - id: UGC-MH-CIRCULAR
+    title: "UGC circular: Circulation of UGC Guidelines on Uniform Policy on Mental Health & Well-Being for HEIs"
+    issuer: "University Grants Commission"
+    doc_type: circular
+    authority_tier: 2
+    jurisdiction: IN
+    date: "2026-01-13"
+    url: "https://www.ugc.gov.in/pdfnews/0135630_Mental-Health-Well-Being-for-HEIs.pdf"
+    local_file: sources/raw/ugc_circular_mh_policy.pdf
+    sha256: aecc200d5356e0c987c265e81139b899e4d50291f9d316c4285dc7404716d537
+    status: current
+    verification: metadata_only
+    ingest: false
+    notes: "Scanned image, no text layer: not ingested into the corpus and never cited for content."
+
+  - id: TELE-MANAS
+    title: "Tele MANAS (National Tele Mental Health Programme) official home page"
+    issuer: "National Health Mission, Ministry of Health and Family Welfare, Government of India"
+    doc_type: service_page
+    authority_tier: 3
+    jurisdiction: IN
+    date: "2026-11-25"
+    url: "https://telemanas.mohfw.gov.in/home"
+    local_file: sources/web/telemanas_home.txt
+    sha256: c71f5ff8bd46133156b75d2885803393d2cb1f36e525a3f413cd3428f048349e
+    status: current
+    verification: verified_live
+    notes: "JS-rendered page; the verified text excerpt is stored locally. Date = 'Website updated on' footer."
+
+  - id: ERSS-112
+    title: "One India, One Emergency Number - 112 (Emergency Response Support System)"
+    issuer: "MyGov, Government of India"
+    doc_type: service_page
+    authority_tier: 3
+    jurisdiction: IN
+    date: "2026-12-10"
+    url: "https://www.mygov.in/task/make-reel-one-india-one-emergency-number-112/"
+    local_file: sources/web/erss_112_mygov.txt
+    sha256: 6cf0530b213cb9e3d160bd11665c357beafcc1255b90f52603248e0daa8d4f88
+    status: current
+    verification: verified_live
+    notes: "112.gov.in itself could not be rendered by the fetcher; MyGov is the GoI citizen portal. Date = access date."
+
+  - id: WHO-LIVE-LIFE-2021
+    title: "LIVE LIFE: an implementation guide for suicide prevention in countries"
+    issuer: "World Health Organization"
+    doc_type: international_guidance
+    authority_tier: 3
+    jurisdiction: GLOBAL
+    date: "2021-06-17"
+    url: "https://www.who.int/publications/i/item/9789240026629"
+    local_file: null
+    sha256: null
+    status: current
+    verification: metadata_only
+    ingest: false
+    notes: "Publication page verified live (ISBN 9789240026629). The PDF could not be downloaded by the fetcher, so its content is NOT in the corpus and is never cited for content."
+
+  - id: SEC-POLICY-SYNTH
+    title: "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2"
+    issuer: "SYNTHETIC institution (fictional, for testing only)"
+    doc_type: institutional
+    authority_tier: 4
+    jurisdiction: IN-SYNTH
+    date: "2026-12-01"
+    url: "local://sources/institutional/sec_policy_synthetic.md"
+    local_file: sources/institutional/sec_policy_synthetic.md
+    sha256: COMPUTE
+    status: current
+    verification: synthetic
+    notes: "Entirely fictional. No real people, numbers or institutions. Used for institution-specific operational fields."
