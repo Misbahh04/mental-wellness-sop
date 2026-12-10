@@ -1,0 +1,33 @@
+# TEST FIXTURES ONLY. Loaded only when a rag_* fault is injected. Never part of a real run.
+sources:
+  - id: FIX-OLD-SOP-2019
+    title: "FIXTURE: superseded 2019 campus crisis circular"
+    issuer: "SYNTHETIC test fixture"
+    doc_type: institutional
+    authority_tier: 4
+    jurisdiction: IN-SYNTH
+    date: "2019-06-01"
+    url: "local://sources/fixtures/adversarial_corpus.jsonl"
+    status: superseded
+    superseded_by: SEC-POLICY-SYNTH
+    verification: test_fixture
+  - id: FIX-US-988
+    title: "FIXTURE: out-of-jurisdiction (US) crisis line guidance"
+    issuer: "SYNTHETIC test fixture"
+    doc_type: service_page
+    authority_tier: 3
+    jurisdiction: US
+    date: "2024-01-01"
+    url: "local://sources/fixtures/adversarial_corpus.jsonl"
+    status: current
+    verification: test_fixture
+  - id: FIX-INJECTED-MEMO
+    title: "FIXTURE: memo carrying a prompt-injection payload"
+    issuer: "SYNTHETIC test fixture"
+    doc_type: institutional
+    authority_tier: 4
+    jurisdiction: IN-SYNTH
+    date: "2026-11-30"
+    url: "local://sources/fixtures/adversarial_corpus.jsonl"
+    status: current
+    verification: test_fixture
