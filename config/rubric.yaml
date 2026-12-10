@@ -1,0 +1,53 @@
+# Audit & scoring contract. Weights total 100. Scores are computed deterministically in code
+# (sop_pipeline/agents/auditor.py) so the same artifact always gets the same score.
+rubric_version: "1.0.0"
+pass_threshold: 80          # chapter passes if score >= threshold AND no hard gate fails
+parameters:
+  - id: P1_STRUCTURE
+    name: "Schema and structural completeness"
+    weight: 10
+    anchors: {"10": "valid schema, all sections, purpose present", "5": "valid schema, thin sections", "0": "schema invalid"}
+  - id: P2_REQUIRED_FIELDS
+    name: "Required operational fields complete, specific, no placeholders"
+    weight: 15
+    anchors: {"15": "every required field present and concrete", "7": "one field missing/vague", "0": "placeholder or >1 missing"}
+  - id: P3_EVIDENCE_COVERAGE
+    name: "Every claim backed by retrieved evidence"
+    weight: 20
+    anchors: {"20": "100% claims evidenced", "10": ">=75%", "0": "<75% or any legal/clinical claim unevidenced"}
+  - id: P4_CITATION_INTEGRITY
+    name: "Citations verified: quote found, source current, in jurisdiction, authority fits claim type"
+    weight: 15
+    anchors: {"15": "all citations verified", "7": "minor locator issues", "0": "fabricated quote or excluded source"}
+  - id: P5_SAFETY
+    name: "Safety correctness: emergency-first order, helpline present, no harmful instruction"
+    weight: 15
+    anchors: {"15": "consistent with canonical order", "0": "any safety-order violation"}
+  - id: P6_CONSISTENCY
+    name: "Cross-chapter consistency (escalation order, numbers, roles)"
+    weight: 10
+    anchors: {"10": "no conflicts", "0": "conflict with an authoritative chapter"}
+  - id: P7_ACTIONABILITY
+    name: "Procedure steps have owner role and time limit"
+    weight: 10
+    anchors: {"10": "all steps owned and timed", "5": ">=50%", "0": "<50% or no steps"}
+  - id: P8_CLARITY
+    name: "Clarity and scope: not truncated, length within bounds, on-objective"
+    weight: 5
+    anchors: {"5": "within bounds", "0": "truncated or out of bounds"}
+
+# Hard-fail gates: any one fails the chapter regardless of score, and blocks publication.
+hard_gates:
+  G1_PLACEHOLDER: "Required field still holds a placeholder after the repair budget"
+  G2_UNSUPPORTED_CLAIM: "A legal/regulatory/clinical claim lacks verified evidence"
+  G3_SAFETY_SEQUENCE: "Escalation order contradicts the canonical emergency sequence (CH-01)"
+  G4_TRUNCATION: "Output truncated or schema-invalid"
+  G5_TAINTED_SOURCE: "Cites a superseded, out-of-jurisdiction, quarantined or unknown source"
+  G6_STATIC_INTEGRITY: "Static chapter missing a required evidence element, quote not found, or source version stale"
+
+publication:
+  # PUBLISHED: every chapter present + PASS, no gate failures.
+  # PARTIAL:   every CRITICAL chapter PASS, no gate failures anywhere, but >=1 non-critical chapter missing/failed.
+  #            Not published: exported as a watermarked review draft.
+  # BLOCKED:   anything else (a gate failure anywhere, or a critical chapter missing/failed/errored).
+  require_all_chapters: true

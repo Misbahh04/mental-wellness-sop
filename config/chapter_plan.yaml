@@ -1,0 +1,169 @@
+# Chapter plan for the "Engineering College Mental Wellness Crisis Response SOP".
+# kind: static  -> assembled deterministically from sources/static/<ID>.yaml (no LLM)
+#       dynamic -> Retriever -> Writer (LLM, strict JSON) -> Validator -> Repairer
+# sequence  = order in the published document
+# depends_on = chapters whose ACCEPTED artifact must exist first (execution order is topological)
+# critical  = a failure or gap here BLOCKS publication (cannot be downgraded to PARTIAL)
+plan_version: "1.0.0"
+sop_title: "Engineering College Mental Wellness Crisis Response SOP"
+canonical_escalation_order: [ENSURE_SAFETY, CALL_EMERGENCY, ALERT_CRT, NOTIFY_COUNSELLOR, NOTIFY_FAMILY, DOCUMENT_AND_REPORT]
+
+chapters:
+  - id: CH-01
+    title: "Emergency Response Sequence and Escalation"
+    kind: dynamic
+    critical: true
+    sequence: 1
+    depends_on: [CH-05, CH-06]
+    objective: "Define the exact, mandatory order of actions when a student is at imminent risk, and the escalation ladder for lower-risk situations."
+    key_contents: ["imminent-risk definition", "canonical escalation order", "who calls 112 / campus medical", "no administrative step before safety", "non-imminent entry point"]
+    authoritative_for: escalation_order
+    required_fields:
+      first_action: "The first action any staff member takes"
+      emergency_number: "National emergency number to call"
+      crt_alert_channel: "How the on-call Crisis Response Team is alerted"
+      max_crt_acknowledge_minutes: "Maximum minutes for the CRT member to acknowledge"
+    retrieval:
+      queries: ["emergency response sequence imminent risk ensure safety call 112", "written protocols immediate referral hospitals suicide prevention helplines", "emergency treatment transportation nearest mental health establishment"]
+      prefer_sources: [SEC-POLICY-SYNTH, SC-SAHA-2025, ERSS-112, MHCA-2017]
+    min_claims: 3
+
+  - id: CH-02
+    title: "Crisis Response Team, Roles and On-call Rota"
+    kind: dynamic
+    critical: true
+    sequence: 2
+    depends_on: [CH-01]
+    objective: "Name every crisis role, its duties, the on-call rota and response-time standards."
+    key_contents: ["CRT membership", "on-call rota publication", "response times", "counsellor appointment requirement", "contact channels"]
+    required_fields:
+      crt_chair_role: "Role that chairs the CRT"
+      on_call_rota_owner: "Office that maintains the 24x7 rota"
+      rota_publication_schedule: "When the rota is published"
+      security_control_room_extension: "Internal extension of the 24x7 control room"
+      counsellor_requirement_basis: "Legal/regulatory basis for appointing a counsellor"
+    retrieval:
+      queries: ["crisis response team members on call rota", "institutions with 100 or more enrolled students appoint qualified counsellor psychologist social worker", "student to counsellor ratio"]
+      prefer_sources: [SEC-POLICY-SYNTH, SC-SAHA-2025, UGC-MH-POLICY]
+    min_claims: 3
+
+  - id: CH-03
+    title: "Recognising Warning Signs and First Response by Staff"
+    kind: dynamic
+    critical: false
+    sequence: 3
+    depends_on: [CH-01]
+    objective: "Equip any staff member to recognise warning signs and give a safe first response consistent with CH-01."
+    key_contents: ["warning signs", "psychological first aid", "what not to do", "hand-off into CH-01 sequence"]
+    required_fields:
+      training_frequency: "How often staff are trained"
+      first_responder_handoff: "Which CH-01 step a first responder hands off into"
+    retrieval:
+      queries: ["teaching non-teaching staff mandatory training twice a year psychological first aid warning signs self-harm referral", "staff identification of warning signs response to self-harm", "psychological first aid gatekeeper training"]
+      prefer_sources: [SC-SAHA-2025, SEC-POLICY-SYNTH, NSPS-2022]
+    min_claims: 3
+
+  - id: CH-04
+    title: "Referral Pathways and External Services"
+    kind: dynamic
+    critical: false
+    sequence: 4
+    depends_on: [CH-01, CH-06]
+    objective: "Describe referral to hospital psychiatry, Tele-MANAS and other services, and how referrals are tracked."
+    key_contents: ["referral criteria", "district hospital linkage", "Tele-MANAS", "tracking to first appointment", "right to access care"]
+    required_fields:
+      primary_referral_destination: "Primary specialist referral destination"
+      tele_manas_number: "Tele-MANAS toll-free number"
+      referral_followup_hours: "Hours within which a referral is followed up"
+    retrieval:
+      queries: ["referral district hospital psychiatry tele-manas", "right to access mental healthcare treatment services funded by appropriate government", "Tele MANAS toll-free number counsellor"]
+      prefer_sources: [SEC-POLICY-SYNTH, TELE-MANAS, MHCA-2017, SC-SAHA-2025]
+    min_claims: 3
+
+  - id: CH-05
+    title: "Legal and Regulatory Framework"
+    kind: static
+    critical: true
+    sequence: 5
+    depends_on: []
+    objective: "State the binding legal and regulatory obligations, each pinned to an exact provision, page and URL."
+    key_contents: ["MHCA 2017 s.115, s.18, s.23, s.94", "Supreme Court Saha guidelines para 35", "DPDP Act 2023 s.7(f)", "UGC Uniform Policy 2026", "NSPS 2022 goal"]
+    static_file: sources/static/CH-05.yaml
+    required_evidence: [MHCA_S115, MHCA_S18, MHCA_S23, SC_GUIDELINE_V, SC_GUIDELINE_VI, DPDP_S7F]
+
+  - id: CH-06
+    title: "Helpline and Emergency Contact Directory"
+    kind: static
+    critical: true
+    sequence: 6
+    depends_on: []
+    objective: "A verified directory of national helplines and the (synthetic) campus contacts."
+    key_contents: ["112 ERSS", "Tele-MANAS 14416 / 1-800-891-4416", "campus control room, counselling centre, medical centre (synthetic)"]
+    static_file: sources/static/CH-06.yaml
+    required_evidence: [ERSS_112, TELE_MANAS_NUMBERS, CAMPUS_CONTROL_ROOM]
+
+  - id: CH-07
+    title: "Confidentiality, Consent and Information Sharing"
+    kind: dynamic
+    critical: false
+    sequence: 7
+    depends_on: [CH-05]
+    objective: "When and with whom mental-health information may be shared, including in an emergency."
+    key_contents: ["right to confidentiality", "need-to-know sharing", "medical-emergency processing basis", "access logging", "family notification"]
+    required_fields:
+      confidentiality_basis: "Statutory basis for confidentiality"
+      emergency_sharing_basis: "Statutory basis for processing data in a medical emergency"
+      register_custodian: "Who holds the confidential incident register"
+    retrieval:
+      queries: ["right to confidentiality mental health information", "medical emergency threat to life processing personal data legitimate use", "need to know incident register access logged"]
+      prefer_sources: [MHCA-2017, DPDP-2023, SEC-POLICY-SYNTH]
+    min_claims: 3
+
+  - id: CH-08
+    title: "Post-crisis Follow-up and Return to Campus"
+    kind: dynamic
+    critical: false
+    sequence: 8
+    depends_on: [CH-01, CH-04]
+    objective: "Support plan, follow-up schedule and academic accommodations after a crisis."
+    key_contents: ["written support plan", "follow-up at 24h / 7d / 30d", "accommodations without diagnosis disclosure", "care and rehabilitation duty"]
+    required_fields:
+      support_plan_owner: "Role that writes the support plan"
+      followup_schedule: "Follow-up contact schedule"
+    retrieval:
+      queries: ["return to campus support plan follow-up 24 hours 7 days 30 days", "care treatment rehabilitation person who attempted suicide reduce risk of recurrence", "academic accommodations without disclosure"]
+      prefer_sources: [SEC-POLICY-SYNTH, MHCA-2017]
+    min_claims: 2
+
+  - id: CH-09
+    title: "Prevention, Training and Campus Safety Measures"
+    kind: dynamic
+    critical: false
+    sequence: 9
+    depends_on: [CH-03]
+    objective: "Upstream prevention: training cadence, environmental safety and visibility of helplines."
+    key_contents: ["twice-yearly training", "tamper-proof fans, restricted rooftops", "helpline display", "sensitisation of parents"]
+    required_fields:
+      environmental_measures: "Environmental safety measures in hostels"
+      helpline_display_locations: "Where helplines must be displayed"
+    retrieval:
+      queries: ["tamper-proof ceiling fans restrict access rooftops balconies", "helpline numbers displayed hostels classrooms common areas websites", "sensitisation programmes parents guardians"]
+      prefer_sources: [SC-SAHA-2025, SEC-POLICY-SYNTH, NSPS-2022]
+    min_claims: 3
+
+  - id: CH-10
+    title: "Records, Reporting, Review and SOP Governance"
+    kind: dynamic
+    critical: false
+    sequence: 10
+    depends_on: [CH-05, CH-07]
+    objective: "Incident records, annual anonymised reporting, and how this SOP is reviewed and versioned."
+    key_contents: ["incident register within 24h", "anonymised annual report", "annual and post-incident review", "version control"]
+    required_fields:
+      incident_record_deadline: "Deadline for recording an incident"
+      annual_report_recipient: "Who receives the annual anonymised report"
+      review_cycle: "SOP review cycle"
+    retrieval:
+      queries: ["anonymised records annual report wellness interventions referrals regulatory authority", "SOP reviewed annually after every critical incident", "incident register 24 hours"]
+      prefer_sources: [SC-SAHA-2025, SEC-POLICY-SYNTH]
+    min_claims: 2

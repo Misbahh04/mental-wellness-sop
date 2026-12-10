@@ -1,0 +1,16 @@
+# Defaults. Precedence: CLI flag > environment variable (SOP_*) > this file > code default.
+provider: mock
+model: null                  # null = provider preset default
+runs_dir: runs
+max_provider_retries: 3      # attempts per LLM call (timeouts / 5xx / rate limits)
+retry_backoff_seconds: 1.5   # exponential base; mock provider never sleeps
+repair_budget: 2             # targeted repair attempts per chapter after first validation failure
+context_window: 32768        # tokens; override per model
+context_cushion_ratio: 0.15  # reserve 15% of the window for tokenizer error and safety
+max_output_tokens: 8192     # Gemini flash models spend part of this on reasoning
+min_output_tokens: 1024      # if less is available after packing evidence, drop evidence instead
+retrieval:
+  top_k: 8                  # >= number of queries + required fields keeps coverage
+  min_score: 1.0             # BM25 score below which a chunk does not count as evidence
+  min_accepted: 2            # fewer accepted chunks than this => abstain (no generation)
+  allowed_jurisdictions: [IN, GLOBAL, IN-SYNTH]
