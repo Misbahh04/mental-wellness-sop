@@ -1,0 +1,45 @@
+# Canonical STATIC content for CH-06 (helpline directory). Assembled without an LLM.
+chapter_id: CH-06
+title: "Helpline and Emergency Contact Directory"
+content_version: "1.0.0"
+reviewed_by: "SOP owner (synthetic review record)"
+reviewed_on: "2026-12-10"
+intro: >
+  Verified national numbers first, then campus contacts. Campus contacts belong to a SYNTHETIC institution
+  and must be replaced with the real institution's verified numbers before any operational use.
+elements:
+  - id: ERSS_112
+    statement: "National emergency number (police, fire, ambulance): 112 (Emergency Response Support System)."
+    source_id: ERSS-112
+    anchor: "ERSS 112 page"
+    page: null
+    quote: "Government of India has notified 112 as a pan-India, single, internationally recognized number for various emergencies"
+    source_sha256: 6cf0530b213cb9e3d160bd11665c357beafcc1255b90f52603248e0daa8d4f88
+  - id: TELE_MANAS_NUMBERS
+    statement: "Tele-MANAS national tele-mental-health helpline (toll-free): 14416 or 1-800-891-4416."
+    source_id: TELE-MANAS
+    anchor: "Home page, helpline numbers"
+    page: null
+    quote: "Dial the Toll-Free numbers below to get in touch with our Counsellor: 14416 OR 1-800 891 4416"
+    source_sha256: c71f5ff8bd46133156b75d2885803393d2cb1f36e525a3f413cd3428f048349e
+  - id: CAMPUS_CONTROL_ROOM
+    statement: "Campus Security Control Room (24x7, alerts the on-call CRT): internal extension 2100 (SYNTHETIC)."
+    source_id: SEC-POLICY-SYNTH
+    anchor: "Section 2.4"
+    page: null
+    quote: "Internal crisis line: Campus Security Control Room, internal extension 2100 (synthetic), staffed 24x7"
+    source_sha256: 391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8
+  - id: CAMPUS_MEDICAL
+    statement: "Campus Medical Centre (24x7, ambulance on standby): internal extension 2200 (SYNTHETIC)."
+    source_id: SEC-POLICY-SYNTH
+    anchor: "Section 2.6"
+    page: null
+    quote: "Campus Medical Centre: internal extension 2200 (synthetic), staffed 24x7 with an ambulance on standby"
+    source_sha256: 391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8
+  - id: CAMPUS_COUNSELLING
+    statement: "Counselling Centre: internal extension 2150 (SYNTHETIC), 09:00-18:00 working days; after hours via the Control Room."
+    source_id: SEC-POLICY-SYNTH
+    anchor: "Section 2.5"
+    page: null
+    quote: "Counselling Centre: internal extension 2150 (synthetic)"
+    source_sha256: 391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8

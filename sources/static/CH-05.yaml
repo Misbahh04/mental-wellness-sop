@@ -1,0 +1,98 @@
+# Canonical STATIC content for CH-05. Assembled without an LLM.
+# Each element pins: source_id, the source file hash it was verified against (source_sha256),
+# a curated legal anchor, the PDF page, and a verbatim quote that must be found on that source's corpus text.
+# Changing any source file without re-reviewing this file makes the chapter STALE (hard fail).
+chapter_id: CH-05
+title: "Legal and Regulatory Framework"
+content_version: "1.0.0"
+reviewed_by: "SOP owner (synthetic review record)"
+reviewed_on: "2026-12-10"
+intro: >
+  This chapter lists the binding legal and regulatory obligations that shape every other chapter.
+  It is canonical content: it is assembled verbatim from verified sources and is never rewritten by a model.
+  Nothing here is legal advice; the institution's legal counsel must confirm applicability.
+elements:
+  - id: MHCA_S115
+    statement: "A person who attempts suicide is presumed, unless proved otherwise, to have severe stress and shall not be tried and punished under the Indian Penal Code. Staff must therefore treat an attempt as a health emergency, never as a disciplinary or criminal matter."
+    source_id: MHCA-2017
+    anchor: "s.115(1)"
+    page: 46
+    quote: "any person who attempts to commit suicide shall be presumed, unless proved otherwise, to have severe stress and shall not be tried and punished under the said Code"
+    source_sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+  - id: MHCA_S115_2
+    statement: "The appropriate Government has a duty to provide care, treatment and rehabilitation to a person who attempted suicide, to reduce the risk of recurrence."
+    source_id: MHCA-2017
+    anchor: "s.115(2)"
+    page: 47
+    quote: "The appropriate Government shall have a duty to provide care, treatment and rehabilitation to a person, having severe stress and who attempted to commit suicide"
+    source_sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+  - id: MHCA_S18
+    statement: "Every person has a right to access mental healthcare and treatment from services run or funded by the appropriate Government."
+    source_id: MHCA-2017
+    anchor: "s.18(1)"
+    page: 9
+    quote: "Every person shall have a right to access mental healthcare and treatment from mental health services run or funded by the appropriate Government"
+    source_sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+  - id: MHCA_S23
+    statement: "A person with mental illness has the right to confidentiality of their mental health information, care and treatment."
+    source_id: MHCA-2017
+    anchor: "s.23(1)"
+    page: 13
+    quote: "A person with mental illness shall have the right to confidentiality in respect of his mental health, mental healthcare, treatment and physical healthcare"
+    source_sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+  - id: MHCA_S94
+    statement: "Emergency treatment under the Act includes transporting the person to the nearest mental health establishment for assessment."
+    source_id: MHCA-2017
+    anchor: "s.94, Explanation"
+    page: 38
+    quote: "includes transportation of the person with mental illness to a nearest mental health establishment for assessment"
+    source_sha256: 9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f
+  - id: SC_GUIDELINE_II
+    statement: "Institutions with 100 or more enrolled students must appoint or engage at least one qualified counsellor, psychologist or social worker."
+    source_id: SC-SAHA-2025
+    anchor: "para 35, Guideline II"
+    page: 51
+    quote: "All educational institutions with 100 or more enrolled students shall appoint/engage at least one qualified"
+    source_sha256: 44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb
+  - id: SC_GUIDELINE_V
+    statement: "Institutions must have written protocols for immediate referral to mental health services, local hospitals and suicide prevention helplines, and must display helplines including Tele-MANAS."
+    source_id: SC-SAHA-2025
+    anchor: "para 35, Guideline V"
+    page: 52
+    quote: "All educational institutions shall establish written protocols for immediate referral to mental health services, local hospitals, and suicide prevention helplines"
+    source_sha256: 44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb
+  - id: SC_GUIDELINE_VI
+    statement: "All teaching and non-teaching staff must be trained at least twice a year in psychological first aid, warning signs, response to self-harm and referral."
+    source_id: SC-SAHA-2025
+    anchor: "para 35, Guideline VI"
+    page: 53
+    quote: "All teaching and non-teaching staff shall undergo mandatory training at least twice a year"
+    source_sha256: 44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb
+  - id: SC_GUIDELINE_X
+    statement: "Institutions must keep anonymised records and prepare an annual report on wellness interventions, referrals and training."
+    source_id: SC-SAHA-2025
+    anchor: "para 35, Guideline X"
+    page: 55
+    quote: "All educational institutions shall maintain anonymised records and prepare an annual report"
+    source_sha256: 44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb
+  - id: DPDP_S7F
+    statement: "Personal data may be processed without fresh consent to respond to a medical emergency involving a threat to life or an immediate threat to health (commencement to be confirmed by legal counsel)."
+    source_id: DPDP-2023
+    anchor: "s.7(f)"
+    page: 7
+    quote: "for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual"
+    source_sha256: 4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15
+  - id: UGC_CRISIS_DEF
+    statement: "The UGC Uniform Policy defines crisis management as immediate, short-term, coordinated action to provide safety in response to severe psychological distress or risk to self or others."
+    source_id: UGC-MH-POLICY
+    anchor: "Definitions (Crisis Management)"
+    page: 9
+    quote: "Immediate, short-term and coordinated actions to provide safety and scope for recovery in response to severe psychological distress"
+    source_sha256: 3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a
+  - id: NSPS_GOAL
+    statement: "The National Suicide Prevention Strategy aims to reduce suicide mortality by 10% by 2030."
+    source_id: NSPS-2022
+    anchor: "Goal"
+    page: 19
+    quote: "reduce suicide mortality by 10% in the country by 2030"
+    source_sha256: 28bc19a396b114b0ec38558f80f238e568ea07b88ebfcbec3bb82cf54d1f9df2
