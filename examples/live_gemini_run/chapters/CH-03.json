@@ -1,0 +1,300 @@
+{
+  "chapter_id": "CH-03",
+  "kind": "dynamic",
+  "input_hash": "7fe132edf73407143da80d746f7521c5eaa4059905c6fe63dcadbc465ef33459",
+  "retrieval": {
+    "chapter_id": "CH-03",
+    "queries": [
+      "teaching non-teaching staff mandatory training twice a year psychological first aid warning signs self-harm referral",
+      "staff identification of warning signs response to self-harm",
+      "psychological first aid gatekeeper training",
+      "How often staff are trained training frequency",
+      "Which CH-01 step a first responder hands off into first responder handoff"
+    ],
+    "accepted": [
+      {
+        "chunk_id": "SC-SAHA-2025:p53:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 53,
+        "locator": "p.53, Guideline VI",
+        "text": "53 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nVI. All teaching and non-teaching staff shall \nundergo mandatory training at least twice a \nyear, conducted by certified mental health \nprofessionals, on psychological first-aid, \nidentification of warning signs, response to \nself-harm, and referral mechanisms. \nVII. All educational institutions shall ensure that \nall teaching, non-teaching, and administrative \nstaff are adequately trained to engage with \nstudents from vulnerable and marginalised \nbackgrounds in a sensitive, inclusive, and non-\ndiscriminatory manner. This shall include, but \nnot be limited to, students belonging to \nScheduled Castes (SC), Scheduled Tribes (ST), \nOther Backward Classes (OBC), Economically \nWeaker Sections (EWS), LGBTQ+ \ncommunities, students with disabilities, those \nin out-of-home care, and students affected by \nbereavement, trauma, or prior suicide \nattempts, or intersecting form of \nmarginalisation. \nVIII. All educational institutions shall establish \nrobust, confidential, and accessible \nmechanisms for the reporting, redressal, and",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 91.3325,
+        "rank": 1
+      },
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:7",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 7. Training and campus safety",
+        "text": "## Section 7. Training and campus safety\n7.1 All staff complete psychological first aid and gatekeeper training twice a year.\n7.2 Hostel rooftops are locked; ceiling fans in hostels are fitted with tamper-proof safety devices.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 43.2971,
+        "rank": 2
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p25:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 25,
+        "locator": "p.25",
+        "text": "e \ninterpersonal functioning. \nGeneral \n \n➢ Group sessions on life-skills and resilience building; handling grief; skills to develop \nself-check-ins for self-care, addressing normalized deviant behaviours on social media; \naddressing ‘psychology speak’. \n4.2 For faculty and Institutional Leaders and Non-teaching staff \n \n➢ Workshops on building resilience and coping skills in teachers, non-teaching staff and \ninstitutional leaders; stress management; anger management / developing skills to help \na hostile student; training in psychological first aid; and building compassionate \ncommunication between the teacher-learner. \n➢ Awareness programmes with parents every 6 months on relevant issues.",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 41.8449,
+        "rank": 3
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p22:0",
+        "source_id": "UGC-MH-POLICY",
+        "page": 22,
+        "locator": "p.22",
+        "text": "20 \nCHAPTER 3 \n \nREADINESS & CRISIS MANAGEMENT MECHANISM IN HEIs \n \n3.1 Suicide Prevention Infrastructure 9 \n \n➢ Prepare peers, faculty and staff to recognize and identify signs of distress in behaviour \nand communication such as abrupt changes in interaction, behaviour or class attendance. \n➢ Provide training to peers and teaching / non-teaching staff to approach the student at \nrisk and convey concern without probing, leading or provocative statements/ questions. \n➢ Report to the concerned person such as the Head / Faculty / Warden / In-charge or MHP, \nas a safeguard, and offer guidance / intervention. \n➢ To ensure strict compliance with the crisis intervention protocol as laid down by the \nguidelines, including appropriate referral to the tertiary care service and communicating \nthe emergency to the family/ person of contact. \n➢ Following the crisis, provide all possible academic, social and emotional support, to \nfacilitate restorative functionality of the individual. \n➢ Actively address all emotional reactions that may be triggered in students/staff, after \nsuch an event (e.g.: stereotyped/ biased statements, expressions of hostility, pity, etc.). \n➢ Extending support to paren",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 29.8114,
+        "rank": 4
+      },
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:1",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 1. Applicability",
+        "text": "## Section 1. Applicability\n1.1 This policy applies to all enrolled students, hostel residents, teaching staff, non-teaching staff and contractors of the Sample Engineering College campus.\n1.2 Total enrolment is 4,200 students, of whom 2,600 live in campus hostels.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 28.8404,
+        "rank": 5
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p26:0",
+        "source_id": "UGC-MH-POLICY",
+        "page": 26,
+        "locator": "p.26",
+        "text": "24 \n4.3 Mindfulness and Relaxation Sessions \n \n➢ Teaching mindfulness techniques and structured journaling exercises as a group activity \nto enhance social connectedness, feelings of gratitude and prosocial behaviour. Faulty \nand non-teaching staff, including institutional leaders, must be encouraged to engage in \nmindfulness and relaxation sessions to enhance well-being, self-regulation and healthy \ncoping strategies. \n➢ Create spaces for quiet reflection or to practice meditation / mindfulness. \n \n➢ Integrate the concept of well-being and happiness into the curriculum via a credit based \nor non-credit based system for encouraging and promoting sustained emotional growth, \nself-regulation and resilience among students. \n4.4 Awareness and Observance Days \n \n➢ Organise campaigns with interested students to raise awareness on the theme (e.g., \ntheme for World Mental Health Day or World Suicide Prevention Day) for the specific \nyear. \n➢ Conduct a workshop on identifying character strengths and practicing a strength every \nday for a week, recording how one feels and any changes in behaviour, thereof. \nReconvene in a week as a follow-up to take the practice further. \n➢ Arrange group com",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 24.2454,
+        "rank": 6
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p22:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 22,
+        "locator": "p.22",
+        "text": "ddress all emotional reactions that may be triggered in students/staff, after \nsuch an event (e.g.: stereotyped/ biased statements, expressions of hostility, pity, etc.). \n➢ Extending support to parents: Address concerns from parents for their wards, should \nthey arise, after such incidents. \n➢ Designate infrastructure/ secure space for confidential student counselling sessions. \n \n➢ The institution should have adequate CCTV installation (without violating privacy), \nlighting, safe spaces and security in hostel corridors, libraries, study areas and high-risk \nzones. \n3.2 Risk Assessment \n \n➢ Student/ Faculty and non-teaching representatives must identify and report early \nwarning signs (e.g.: social withdrawal, absenteeism, behavioural changes such as \nagitationƒ or increased risk-taking) to the concerned in-charge.9 \n➢ Provide calm, empathetic listening without judgment to a student at potential risk",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 24.0062,
+        "rank": 7
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p46:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 46,
+        "locator": "p.46, para 30",
+        "text": "46 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nStudents and the Prevention of Suicides in Higher \nEducational Institutions, under the chairpersonship \nof Hon’ble Justice (Retd.) Shri Ravindra Bhat. The \nTask Force includes eminent experts from \npsychiatry, child development, education, public \nhealth, and civil society, and has been entrusted with \nidentifying the root causes of student suicides, \nevaluating the effectiveness of current policies, and \nrecommending institutional and regulatory reforms. \nWe have been informed that the Task Force has \nconvened its first and second meetings, constituted \nworking groups, and is in the process of gathering \ninputs from stakeholders to formulate a robust and \ncomprehensive framework. \n30. While the final report of the Task Force is \nawaited, and the framework is under preparation, the \nimmediacy of the crisis demands immediate \ninstitutional safeguards to prevent further loss of life \nand to establish accountability criterion. In such a \ncontext, the Court is not only empowered but \nconstitutionally obligated to step in.",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 14.6162,
+        "rank": 8
+      }
+    ],
+    "excluded": [],
+    "conflicts": [],
+    "abstain": false,
+    "abstain_reason": ""
+  },
+  "draft": {
+    "chapter_id": "CH-03",
+    "title": "Recognising Warning Signs and First Response by Staff",
+    "purpose": "Equip all teaching and non-teaching staff members to recognise early warning signs of emotional distress and deliver a safe, empathetic first response that seamlessly integrates into the CH-01 crisis response sequence.",
+    "sections": [
+      {
+        "heading": "Warning Signs and Distress Identification",
+        "body": "Staff members are positioned to observe changes in student conduct and communication. Early indicators of distress include abrupt changes in social interaction, class attendance, or observable behavior, as well as social withdrawal and agitation.",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "heading": "Psychological First Aid and What Not to Do",
+        "body": "When engaging a student showing signs of distress, staff must provide calm, empathetic listening without judgment. Staff must convey concern without asking probing, leading, or provocative questions, ensuring the interaction does not escalate distress.",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "heading": "Mandatory Staff Training Frequency",
+        "body": "To maintain readiness across campus, all teaching and non-teaching staff must complete psychological first aid and gatekeeper training twice a year.",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "heading": "Hand-Off into CH-01 Sequence",
+        "body": "Once a student in distress or risk of self-harm is identified, the responding staff member initiates immediate care by remaining with the student and handing off into the CH-01 first action protocol: ensuring physical safety, removing immediate means of harm if safe to do so, and maintaining continuous supervision until crisis responders take over.",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      }
+    ],
+    "procedure_steps": [
+      {
+        "step": 1,
+        "action": "Identify warning signs of distress in student behaviour or communication, including sudden changes in interaction or class attendance.",
+        "owner_role": "Staff Member",
+        "time_limit": "Immediate upon observation",
+        "action_code": null,
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Approach the student in distress, conveying concern with calm, empathetic listening without judgment and avoiding probing or provocative questions.",
+        "owner_role": "First Responding Staff Member",
+        "time_limit": "Immediate",
+        "action_code": "ENSURE_SAFETY",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "Hand off into CH-01 sequence: stay with the student, remove immediate means of harm if safe to do so, and never leave the student alone.",
+        "owner_role": "First Responding Staff Member",
+        "time_limit": "Immediate",
+        "action_code": "ENSURE_SAFETY",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "step": 4,
+        "action": "If immediate life safety risks emerge, call emergency services at 112 and alert Campus Security Control Room at extension 2100.",
+        "owner_role": "First Responding Staff Member",
+        "time_limit": "Within 10 minutes",
+        "action_code": "CALL_EMERGENCY",
+        "claim_ids": [
+          "C1"
+        ]
+      }
+    ],
+    "operational_fields": {
+      "training_frequency": "Twice a year",
+      "first_responder_handoff": "ENSURE_SAFETY: Stay with the student, remove immediate means of harm if safe to do so, and do not leave the student alone"
+    },
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "All staff complete psychological first aid and gatekeeper training twice a year.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:7",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 7. Training and campus safety",
+            "quote": "7.1 All staff complete psychological first aid and gatekeeper training twice a year."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "Faculty and staff are trained to recognise signs of distress in behaviour and communication such as abrupt changes in interaction, behaviour, or class attendance.",
+        "claim_type": "clinical",
+        "evidence": [
+          {
+            "chunk_id": "UGC-MH-POLICY:p22:0",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "p.22",
+            "quote": "Prepare peers, faculty and staff to recognize and identify signs of distress in behaviour and communication such as abrupt changes in interaction, behaviour or class attendance."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "Training directs teaching and non-teaching staff to approach students at risk and convey concern without probing, leading, or provocative statements or questions.",
+        "claim_type": "clinical",
+        "evidence": [
+          {
+            "chunk_id": "UGC-MH-POLICY:p22:0",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "p.22",
+            "quote": "Provide training to peers and teaching / non-teaching staff to approach the student at risk and convey concern without probing, leading or provocative statements/ questions."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "text": "Staff must provide calm, empathetic listening without judgment to a student at potential risk.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "UGC-MH-POLICY:p22:1",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "p.22",
+            "quote": "Provide calm, empathetic listening without judgment to a student at potential risk"
+          }
+        ]
+      }
+    ],
+    "escalation_order": [
+      "ENSURE_SAFETY",
+      "CALL_EMERGENCY"
+    ]
+  },
+  "issues": [],
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "task": "write",
+      "model": "gemini-3.5-flash",
+      "finish_reason": "stop",
+      "provider_attempts": 1,
+      "issues": []
+    }
+  ],
+  "budgets": [
+    {
+      "context_window": 32768,
+      "cushion": 4915,
+      "fixed_input": 760,
+      "evidence_tokens": 1880,
+      "evidence_kept": 8,
+      "evidence_dropped": 0,
+      "output_cap": 8192
+    }
+  ],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "models_used": [
+    "gemini-3.5-flash"
+  ],
+  "prompt_version": "writer_v1+repair_v1",
+  "evidence_used": [
+    "SC-SAHA-2025:p53:0",
+    "SEC-POLICY-SYNTH:7",
+    "UGC-MH-POLICY:p25:1",
+    "UGC-MH-POLICY:p22:0",
+    "SEC-POLICY-SYNTH:1",
+    "UGC-MH-POLICY:p26:0",
+    "UGC-MH-POLICY:p22:1",
+    "SC-SAHA-2025:p46:0"
+  ],
+  "sources": {
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    },
+    "UGC-MH-POLICY": {
+      "title": "UGC Guidelines on Uniform Policy on Mental Health & Well-Being for Higher Educational Institutions",
+      "issuer": "University Grants Commission (approved in its 594th meeting)",
+      "date": "2026-01-13",
+      "url": "https://www.ugc.gov.in/pdfnews/0632835_Uniform-Policy-on-Mental-Health-and-Well-Being-for-HEI.pdf",
+      "verification": "verified_live",
+      "sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a"
+    }
+  }
+}

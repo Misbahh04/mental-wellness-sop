@@ -1,0 +1,304 @@
+{
+  "chapter_id": "CH-07",
+  "kind": "dynamic",
+  "input_hash": "c941b8f672a119b08ba2ea3a7463e34c47ffed39d2cb68da0acff6625dd6d8a4",
+  "retrieval": {
+    "chapter_id": "CH-07",
+    "queries": [
+      "right to confidentiality mental health information",
+      "medical emergency threat to life processing personal data legitimate use",
+      "need to know incident register access logged",
+      "Statutory basis for confidentiality confidentiality basis",
+      "Statutory basis for processing data in a medical emergency emergency sharing basis",
+      "Who holds the confidential incident register register custodian"
+    ],
+    "accepted": [
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:5",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 5. Confidentiality and records",
+        "text": "## Section 5. Confidentiality and records\n5.1 Mental health information is shared only on a need-to-know basis with CRT members directly involved in the response.\n5.2 The confidential incident register is held by the Counselling Centre; access is logged.\n5.3 Annual anonymised statistics are reported to the Governing Body and the regulator.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 40.4074,
+        "rank": 1
+      },
+      {
+        "chunk_id": "DPDP-2023:p7:0",
+        "source_id": "DPDP-2023",
+        "page": 7,
+        "locator": "p.7",
+        "text": "SEC. 1] THE GAZETTE OF INDIA EXTRAORDINARY 7\n(c) for the performance by the State or any of its instrumentalities of any function\nunder any law for the time being in force in India or in the interest of sovereignty and\nintegrity of India or security of the State;\n(d) for fulfilling any obligation under any law for the time being in force in India\non any person to disclose any information to the State or any of its instrumentalities,\nsubject to such processing being in accordance with the provisions regarding\ndisclosure of such information in any other law for the time being in force;\n(e) for compliance with any judgment or decree or order issued under any law\nfor the time being in force in India, or any judgment or order relating to claims of a\ncontractual or civil nature under any law for the time being in force outside India;\n(f) for responding to a medical emergency involving a threat to the life or\nimmediate threat to the health of the Data Principal or any other individual;\n (g) for taking measures to provide medical treatment or health services to any\nindividual during an epidemic, outbreak of disease, or any other threat to public\nhealth;\n(h) for taking measures to ensure sa",
+        "source_sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+        "score": 26.0567,
+        "rank": 2
+      },
+      {
+        "chunk_id": "MHCA-2017:p13:2",
+        "source_id": "MHCA-2017",
+        "page": 13,
+        "locator": "p.13, s.25",
+        "text": "alth establishment shall be released to the media without\nthe consent of the person with mental illness.\n(2) The right to confidentiality of person with mental illness shall also apply to all\ninformation stored in electronic or digital format in real or virtual space.\n25. (1) All persons with mental illness shall have the right to access their basic medical\nrecords as may be prescribed.\n(2) The mental health professional in charge of such records may withhold specific\ninformation in the medical records if disclosure would result in,––\n(a) serious mental harm to the person with mental illness; or\n(b) likelihood of harm to other persons.\n(3) When any information in the medical records is withheld from the person, the\nmental health professional shall inform the person with mental illness of his right to apply to\nthe concerned Board for an order to release such information.\nRight to\nconfiden-\ntiality.\nRestriction on\nrelease of\ninformation\nin respect of\nmental illness.\nRight to\naccess\nmedical\nrecords.",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 23.5094,
+        "rank": 3
+      },
+      {
+        "chunk_id": "DPDP-2023:p6:3",
+        "source_id": "DPDP-2023",
+        "page": 6,
+        "locator": "p.6",
+        "text": "its instrumentalities and is notified\nby the Central Government,\nsubject to standards followed for processing being in accordance with the policy\nissued by the Central Government or any law for the time being in force for governance\nof personal data.\nIllustration.\nX. a pregnant woman, enrols herself on an app or website to avail of government’s\nmaternity benefits programme, while consenting to provide her personal data for the purpose\nof availing of such benefits. Government may process the personal data of X processing to\ndetermine her eligibility to receive any other prescribed benefit from the government;\nCertain\nlegitimate uses.",
+        "source_sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+        "score": 21.9759,
+        "rank": 4
+      },
+      {
+        "chunk_id": "MHCA-2017:p12:0",
+        "source_id": "MHCA-2017",
+        "page": 12,
+        "locator": "p.12, s.21",
+        "text": "12 THE GAZETTE OF INDIA EXTRAORDINARY [PART II—\n(k) to be protected from all forms of physical, verbal, emotional and sexual\nabuse.\n21. (1) Every person with mental illness shall be treated as equal to persons with\nphysical illness in the provision of all healthcare which shall include the following, namely:–\n(a) there shall be no discrimination on any basis including gender, sex, sexual\norientation, religion, culture, caste, social or political beliefs, class or disability;\n(b) emergency facilities and emergency services for mental illness shall be of the\nsame quality and availability as those provided to persons with physical illness;\n(c) persons with mental illness shall be entitled to the use of ambulance services\nin the same manner, extent and quality as provided to persons with physical illness;\n(d) living conditions in health establishments shall be of the same manner, extent\nand quality as provided to persons with physical illness; and\n(e) any other health services provided to persons with physical illness shall be\nprovided in same manner, extent and quality to persons with mental illness.\n(2) A child under the age of three years of a woman receiving care, treatment or\nreha",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 21.1342,
+        "rank": 5
+      },
+      {
+        "chunk_id": "DPDP-2023:p8:3",
+        "source_id": "DPDP-2023",
+        "page": 8,
+        "locator": "p.8, s.10",
+        "text": "es of Data Fiduciaries or for such purposes, and\nsubject to such conditions, as may be prescribed.\n(5) The Central Government may, if satisfied that a Data Fiduciary has ensured that its\nprocessing of personal data of children is done in a manner that is verifiably safe, notify for\nsuch processing by such Data Fiduciary the age above which that Data Fiduciary shall be\nexempt from the applicability of all or any of the obligations under sub-sections (1) and (3)\nin respect of processing by that Data Fiduciary as the notification may specify.\n10. (1) The Central Government may notify any Data Fiduciary or class of Data\nFiduciaries as Significant Data Fiduciary, on the basis of an assessment of such relevant\nfactors as it may determine, including—\nProcessing of\npersonal data\nof children.\nAdditional\nobligations of\nSignificant\nData\nFiduciary.",
+        "source_sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+        "score": 21.121,
+        "rank": 6
+      },
+      {
+        "chunk_id": "MHCA-2017:p13:1",
+        "source_id": "MHCA-2017",
+        "page": 13,
+        "locator": "p.13, s.24",
+        "text": "d during\ncare or treatment with the following exceptions, namely:––\n(a) release of information to the nominated representative to enable him to fulfil\nhis duties under this Act;\n(b) release of information to other mental health professionals and other health\nprofessionals to enable them to provide care and treatment to the person with mental\nillness;\n(c) release of information if it is necessary to protect any other person from harm\nor violence;\n(d) only such information that is necessary to protect against the harm identified\nshall be released;\n(e) release only such information as is necessary to prevent threat to life;\n(f) release of information upon an order by concerned Board or the Central\nAuthority or High Court or Supreme Court or any other statutory authority competent\nto do so; and\n(g) release of information in the interests of public safety and security.\n24. (1) No photograph or any other information relating to a person with mental illness\nundergoing treatment at a mental health establishment shall be released to the media without\nthe consent of the person with mental illness.\n(2) The right to confidentiality of person with mental illness shall also apply to all\ninformat",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 20.281,
+        "rank": 7
+      },
+      {
+        "chunk_id": "MHCA-2017:p15:1",
+        "source_id": "MHCA-2017",
+        "page": 15,
+        "locator": "p.15, s.32",
+        "text": "anning, developing and\nimplementing educational and training programmes in collaboration with institutions of higher\neducation and training, to increase the human resources available to deliver mental health\ninterventions and to improve the skills of the available human resources to better address\nthe needs of persons with mental illness.\n(2) The appropriate Government shall, at the minimum, train all medical officers in\npublic healthcare establishments and all medical officers in the prisons or jails to provide\nbasic and emergency mental healthcare.\n(3) The appropriate Government shall make efforts to meet internationally accepted\nguidelines for number of mental health professionals on the basis of population, within ten\nyears from the commencement of this Act.\n32. The appropriate Government shall take all measures to ensure effective co-ordination\nbetween services provided by concerned Ministries and Departments such as those dealing\nwith health, law, home affairs, human resources, social justice, employment, education, women\nand child development, medical education to address issues of mental health care.\nCHAPTER VII\nCENTRAL MENTAL HEALTH AUTHORITY\n33. The Central Government sha",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 20.208,
+        "rank": 8
+      }
+    ],
+    "excluded": [],
+    "conflicts": [],
+    "abstain": false,
+    "abstain_reason": ""
+  },
+  "draft": {
+    "chapter_id": "CH-07",
+    "title": "Confidentiality, Consent and Information Sharing",
+    "purpose": "Define legal, regulatory, and institutional frameworks governing mental health information confidentiality, lawful disclosures in emergencies, and record access management.",
+    "sections": [
+      {
+        "heading": "Confidentiality Mandate and Scope",
+        "body": "Persons with mental illness hold a statutory right to confidentiality that encompasses all information stored in electronic or digital format in real or virtual space. Institutional records concerning student mental health must strictly adhere to confidentiality protections.",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "heading": "Emergency Sharing and Family Notification",
+        "body": "Mental health data may be shared without prior consent when responding to a medical emergency involving a threat to the life or immediate threat to the health of the individual or others. Disclosures are strictly limited to information necessary to prevent a threat to life or to enable nominated representatives to carry out their duties.",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "heading": "Need-to-Know Sharing and Access Logging",
+        "body": "Mental health information is shared exclusively on a need-to-know basis with CRT members directly involved in the response. All entries and reviews are tracked within the confidential incident register held securely by the Counselling Centre.",
+        "claim_ids": [
+          "C1"
+        ]
+      }
+    ],
+    "procedure_steps": [
+      {
+        "step": 1,
+        "action": "Restrict all crisis-related communication and disclose student mental health details strictly on a need-to-know basis to CRT members directly responding to the event.",
+        "owner_role": "Crisis Response Team Coordinator",
+        "time_limit": "Immediate",
+        "action_code": "ALERT_CRT",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Disclose only the minimum necessary information to nominated representatives or family to prevent threat to life or manage the medical emergency.",
+        "owner_role": "Mental Health Professional",
+        "time_limit": "Immediate",
+        "action_code": "NOTIFY_FAMILY",
+        "claim_ids": [
+          "C3",
+          "C4"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "Document all incident details and log every record access in the confidential incident register maintained at the Counselling Centre.",
+        "owner_role": "Counselling Centre Custodian",
+        "time_limit": "Immediate",
+        "action_code": "DOCUMENT_AND_REPORT",
+        "claim_ids": [
+          "C1"
+        ]
+      }
+    ],
+    "operational_fields": {
+      "confidentiality_basis": "Mental Healthcare Act, 2017, Section 24",
+      "emergency_sharing_basis": "Digital Personal Data Protection Act, 2023, Section 7(f) (medical emergency involving threat to life or immediate threat to health)",
+      "register_custodian": "Counselling Centre"
+    },
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "Mental health information is shared strictly on a need-to-know basis with CRT members directly involved in the response, and the confidential incident register is held by the Counselling Centre with access logged.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:5",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 5. Confidentiality and records",
+            "quote": "Mental health information is shared only on a need-to-know basis with CRT members directly involved in the response."
+          },
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:5",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 5. Confidentiality and records",
+            "quote": "The confidential incident register is held by the Counselling Centre; access is logged."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "The right to confidentiality of a person with mental illness applies to all information stored in electronic or digital format in real or virtual space.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p13:2",
+            "source_id": "MHCA-2017",
+            "locator": "p.13, s.25",
+            "quote": "The right to confidentiality of person with mental illness shall also apply to all\ninformation stored in electronic or digital format in real or virtual space."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "Statutory exceptions permit the release of information to a nominated representative to enable duties under the Act and allow releasing only such information as is necessary to prevent threat to life.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p13:1",
+            "source_id": "MHCA-2017",
+            "locator": "p.13, s.24",
+            "quote": "release of information to the nominated representative to enable him to fulfil\nhis duties under this Act;"
+          },
+          {
+            "chunk_id": "MHCA-2017:p13:1",
+            "source_id": "MHCA-2017",
+            "locator": "p.13, s.24",
+            "quote": "release only such information as is necessary to prevent threat to life;"
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "text": "Personal data may be processed without consent for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "DPDP-2023:p7:0",
+            "source_id": "DPDP-2023",
+            "locator": "p.7",
+            "quote": "for responding to a medical emergency involving a threat to the life or\nimmediate threat to the health of the Data Principal or any other individual;"
+          }
+        ]
+      }
+    ],
+    "escalation_order": [
+      "ALERT_CRT",
+      "NOTIFY_FAMILY",
+      "DOCUMENT_AND_REPORT"
+    ]
+  },
+  "issues": [],
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "task": "write",
+      "model": "gemini-3.7-flash",
+      "finish_reason": "stop",
+      "provider_attempts": 1,
+      "issues": []
+    }
+  ],
+  "budgets": [
+    {
+      "context_window": 32768,
+      "cushion": 4915,
+      "fixed_input": 682,
+      "evidence_tokens": 2105,
+      "evidence_kept": 8,
+      "evidence_dropped": 0,
+      "output_cap": 8192
+    }
+  ],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "models_used": [
+    "gemini-3.7-flash"
+  ],
+  "prompt_version": "writer_v1+repair_v1",
+  "evidence_used": [
+    "SEC-POLICY-SYNTH:5",
+    "DPDP-2023:p7:0",
+    "MHCA-2017:p13:2",
+    "DPDP-2023:p6:3",
+    "MHCA-2017:p12:0",
+    "DPDP-2023:p8:3",
+    "MHCA-2017:p13:1",
+    "MHCA-2017:p15:1"
+  ],
+  "sources": {
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    },
+    "MHCA-2017": {
+      "title": "The Mental Healthcare Act, 2017 (Act No. 10 of 2017)",
+      "issuer": "Ministry of Law and Justice (Legislative Department), Government of India; Gazette of India Extraordinary, 7 April 2017",
+      "date": "2017-04-07",
+      "url": "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-mental-healthcare-act,-2017.pdf",
+      "verification": "verified_live",
+      "sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f"
+    },
+    "DPDP-2023": {
+      "title": "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023)",
+      "issuer": "Ministry of Law and Justice, Government of India (published by MeitY)",
+      "date": "2023-08-11",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "verification": "verified_live",
+      "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15"
+    }
+  }
+}

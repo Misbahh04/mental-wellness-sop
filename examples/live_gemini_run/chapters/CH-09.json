@@ -1,0 +1,323 @@
+{
+  "chapter_id": "CH-09",
+  "kind": "dynamic",
+  "input_hash": "a000ba131740395d2befe0ee4fd4fcc576e26297948a6b211b2d8be9a4ccb484",
+  "retrieval": {
+    "chapter_id": "CH-09",
+    "queries": [
+      "tamper-proof ceiling fans restrict access rooftops balconies",
+      "helpline numbers displayed hostels classrooms common areas websites",
+      "sensitisation programmes parents guardians",
+      "Environmental safety measures in hostels environmental measures",
+      "Where helplines must be displayed helpline display locations"
+    ],
+    "accepted": [
+      {
+        "chunk_id": "SC-SAHA-2025:p52:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 52,
+        "locator": "p.52, Guideline III",
+        "text": "52 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nIII. All educational institutions shall ensure \noptimal student-to-counsellor ratios. \nDedicated mentors or counsellors shall be \nassigned to smaller batches of students, \nespecially during examination periods and \nacademic transitions, to provide consistent, \ninformal, and confidential support. \nIV. All educational institutions, more particularly \nthe coaching institutes/centres, shall, as far as \npossible, refrain from engaging in batch \nsegregation based on academic performance, \npublic shaming, or assignment of academic \ntargets disproportionate to students’ \ncapacities. \nV. All educational institutions shall establish \nwritten protocols for immediate referral to \nmental health services, local hospitals, and \nsuicide prevention helplines. Suicide helpline \nnumbers, including Tele-MANAS and other \nnational services, shall be prominently \ndisplayed in hostels, classrooms, common \nareas, and on websites in large and legible \nprint.",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 52.5249,
+        "rank": 1
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p57:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 57,
+        "locator": "p.57, Guideline XIV",
+        "text": "57 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nbullying, drugs, and other harmful \nsubstances, thereby ensuring a safe and \nhealthy living and learning environment for all \nstudents. \nXIV. All residential-based institutions shall install \ntamper-proof ceiling fans or equivalent safety \ndevices, and shall restrict access to rooftops, \nbalconies, and other high-risk areas, in order \nto deter impulsive acts of self-harm. \nXV. All coaching hubs, including but not limited to \nJaipur, Kota, Sikar, Chennai, Hyderabad, \nDelhi, Mumbai, and other cities where \nstudents migrate in large numbers for \ncompetitive examination preparation, shall \nimplement heightened mental health \nprotections and preventive measures. These \nregions, having witnessed disproportionately \nhigh incidents of student suicides, require \nspecial attention. The concerned authorities, \nnamely, the Department of Education, District \nAdministration, and management of \neducational institutions, shall ensure the \nprovision of regular career counselling for \nstudents and parents, regulation of academic",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 52.0238,
+        "rank": 2
+      },
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:7",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 7. Training and campus safety",
+        "text": "## Section 7. Training and campus safety\n7.1 All staff complete psychological first aid and gatekeeper training twice a year.\n7.2 Hostel rooftops are locked; ceiling fans in hostels are fitted with tamper-proof safety devices.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 47.2991,
+        "rank": 3
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p27:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 27,
+        "locator": "p.27",
+        "text": ". \n \n● Number of capacity building programmes held with faculty, staff and peer supporters. \n \n● Feedback from students, staff, and families on well-being initiatives. \n \n● Details of safety audits and infrastructure compliance. \n \n● Number of awareness/sensitization sessions conducted for parents and community. \n \n● Inclusion measures for marginalised and vulnerable groups. \n \n● Institutional 24x7 Helpline and Emergency Contact (e.g. UGC Anti-Ragging Helpline, \nTele MANAS, Women’s Helpline) prominently displayed on the institution’s website \nand within the campus, hostels and other student services areas.",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 23.9645,
+        "rank": 4
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p54:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 54,
+        "locator": "p.54, Guideline IX",
+        "text": "54 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nprevention of incidents involving sexual \nassault, harassment, ragging, and bullying on \nthe basis of caste, class, gender, sexual \norientation, disability, religion, or ethnicity. \nEvery such institution shall constitute an \ninternal committee or designated authority \nempowered to take immediate action on \ncomplaints and provide psycho-social support \nto victims. Institutions shall also maintain zero \ntolerance for retaliatory actions against \ncomplainants or whistle-blowers. In all such \ncases, immediate referral to trained mental \nhealth professionals must be ensured, and the \nstudent's safety, physical and psychological, \nshall be prioritised. Failure to take timely or \nadequate action in such cases, especially \nwhere such neglect contributes to a student’s \nself-harm or suicide, shall be treated as \ninstitutional culpability, making the \nadministration liable to regulatory and legal \nconsequences. \nIX. All educational Institutions shall regularly \norganise sensitisation programmes (physical \nand/or online) for parents and guardians on",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 22.8258,
+        "rank": 5
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p24:0",
+        "source_id": "UGC-MH-POLICY",
+        "page": 24,
+        "locator": "p.24",
+        "text": "22 \n➢ The portal must offer details of self-assessment tools and psychoeducation resources. \n \n➢ Digital forms for reporting distress, harassment, or emotional difficulties \n \n➢ Partnership of institutional 24x7 helpline with government helplines (Tele MANAS \nand other national helplines) for extended support after hours.",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 17.9514,
+        "rank": 6
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p55:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 55,
+        "locator": "p.55, Guideline X",
+        "text": "55 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nstudent mental health. It shall be the duty of \nthe institution to sensitise the parents and \nguardians to avoid placing undue academic \npressure, to recognise signs of psychological \ndistress, and to respond empathetically and \nsupportively. Further, mental health literacy, \nemotional regulation, life skills education, and \nawareness of institutional support services \nshall be integrated into student orientation \nprogrammes and co-curricular activities. \nX. All educational institutions shall maintain \nanonymised records and prepare an annual \nreport indicating the number of wellness \ninterventions, student referrals, training \nsessions, and mental health-related activities. \nThis report shall be submitted to the relevant \nregulatory authority, which may be the State \nEducation Department, University Grants \nCommission (UGC), All India Council for \nTechnical Education (AICTE), Central Board of \nSecondary Education (CBSE), or as otherwise \nindicated. \nXI. All educational institutions shall prioritise \nextracurricular activities, including sports,",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 15.8957,
+        "rank": 7
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p17:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 17,
+        "locator": "p.17",
+        "text": "need to be displayed on the website of the HEI. \nc. The HEIs shall depute the required mental health professionals as per the ratio of the \nstudents. \nd. HEIs shall depute the required faculty mentors as per the ratio of the students (for \nexample: 1:500). \ne. HEIs shall depute the students for peer-support as per the ratio of the students (for \nexample: 1:100). \nf. The HEIs shall run a 24x7 helpline for registering grievances and other psychosocial \nconcerns of the students. \ng. The HEIs shall interlink the Tele MANAS and other established helplines with their 24x7 \nhelpline. \nh. HEIs shall develop linkages with the National Mental Health Programme (NMHP)16, \nwith its District Mental Health Programme (DMHP), who offers services like outpatient \ncare, counselling, medication, outreach, and inpatient facilities at the district level to \nprovide suicide prevention services, workplace stress management, life-skills training \nand counselling in schools and colleges. Several primary healthcare centers have been \nupgraded into Ayushman Arogya Mandirs to integrate mental health services into \nprimary care17. \ni. HEIs shall ensure the required funds for implementation of the Uniform Mental",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 13.5612,
+        "rank": 8
+      }
+    ],
+    "excluded": [],
+    "conflicts": [],
+    "abstain": false,
+    "abstain_reason": ""
+  },
+  "draft": {
+    "chapter_id": "CH-09",
+    "title": "Prevention, Training and Campus Safety Measures",
+    "purpose": "Establish protocol for upstream suicide prevention, mandatory staff gatekeeper training cadence, environmental safety measures in student accommodations, and prominent display of helpline numbers.",
+    "sections": [
+      {
+        "heading": "Staff Gatekeeper Training Cadence",
+        "body": "Upstream prevention requires systemic capacity building across campus staff. All staff members must complete psychological first aid and gatekeeper training twice a year to recognize early warning signs of emotional distress.",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "heading": "Environmental Safety and Access Restrictions",
+        "body": "To deter impulsive self-harm, physical infrastructure safety measures are mandatory in residential facilities. Hostel rooftops must remain locked, and ceiling fans in hostels must be fitted with tamper-proof safety devices.",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "heading": "Visibility of Crisis Helplines",
+        "body": "Prominent display of emergency and support contacts ensures immediate access during crisis situations. Suicide helpline numbers, including Tele-MANAS and other national services, must be prominently displayed in hostels, classrooms, common areas, and institutional websites in large, legible print.",
+        "claim_ids": [
+          "C3"
+        ]
+      },
+      {
+        "heading": "Parental Sensitisation and Community Engagement",
+        "body": "Preventive strategies extend to family support systems. Educational institutions must regularly organise physical or online sensitisation programmes for parents and guardians regarding student mental health and academic pressure.",
+        "claim_ids": [
+          "C4"
+        ]
+      }
+    ],
+    "procedure_steps": [
+      {
+        "step": 1,
+        "action": "Inspect hostel infrastructure to verify that hostel rooftops are locked and ceiling fans are fitted with tamper-proof safety devices.",
+        "owner_role": "Hostel Warden",
+        "time_limit": "Monthly",
+        "action_code": "ENSURE_SAFETY",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Organize and execute mandatory psychological first aid and gatekeeper training for all campus staff twice a year.",
+        "owner_role": "Training Coordinator",
+        "time_limit": "Twice a year",
+        "action_code": null,
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "Post and audit prominent helpline signage, including Tele-MANAS and national services, across hostels, classrooms, common areas, and institutional websites.",
+        "owner_role": "Communications Officer",
+        "time_limit": "Continuous",
+        "action_code": null,
+        "claim_ids": [
+          "C3"
+        ]
+      },
+      {
+        "step": 4,
+        "action": "Conduct sensitisation sessions (physical or online) for parents and guardians focusing on student mental health awareness.",
+        "owner_role": "Student Welfare Officer",
+        "time_limit": "Bi-annually",
+        "action_code": null,
+        "claim_ids": [
+          "C4"
+        ]
+      },
+      {
+        "step": 5,
+        "action": "Document all safety audits, training attendance logs, and helpline visibility checks for institutional reporting.",
+        "owner_role": "Compliance Officer",
+        "time_limit": "Annually",
+        "action_code": "DOCUMENT_AND_REPORT",
+        "claim_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ]
+      }
+    ],
+    "operational_fields": {
+      "environmental_measures": "Hostel rooftops are locked; ceiling fans in hostels are fitted with tamper-proof safety devices.",
+      "helpline_display_locations": "Hostels, classrooms, common areas, and websites"
+    },
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "All staff complete psychological first aid and gatekeeper training twice a year.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:7",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 7. Training and campus safety",
+            "quote": "All staff complete psychological first aid and gatekeeper training twice a year."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "Hostel rooftops must be locked and ceiling fans fitted with tamper-proof safety devices to prevent self-harm.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:7",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 7. Training and campus safety",
+            "quote": "Hostel rooftops are locked; ceiling fans in hostels are fitted with tamper-proof safety devices."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "Suicide helpline numbers including Tele-MANAS must be prominently displayed across hostels, classrooms, common areas, and websites in large print.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p52:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "p.52, Guideline III",
+            "quote": "Suicide helpline \nnumbers, including Tele-MANAS and other \nnational services, shall be prominently \ndisplayed in hostels, classrooms, common \nareas, and on websites in large and legible \nprint."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "text": "Educational institutions shall regularly organize physical or online sensitisation programmes for parents and guardians.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p54:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "p.54, Guideline IX",
+            "quote": "All educational Institutions shall regularly \norganise sensitisation programmes (physical \nand/or online) for parents and guardians on"
+          }
+        ]
+      }
+    ],
+    "escalation_order": [
+      "ENSURE_SAFETY",
+      "DOCUMENT_AND_REPORT"
+    ]
+  },
+  "issues": [
+    {
+      "code": "WEAK_AUTHORITY",
+      "severity": "soft",
+      "message": "regulatory claim rests on tier-4 source SEC-POLICY-SYNTH",
+      "path": "claims[1].evidence[0]"
+    }
+  ],
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "task": "write",
+      "model": "gemini-3.5-flash",
+      "finish_reason": "stop",
+      "provider_attempts": 1,
+      "issues": [
+        {
+          "code": "WEAK_AUTHORITY",
+          "severity": "soft",
+          "message": "regulatory claim rests on tier-4 source SEC-POLICY-SYNTH",
+          "path": "claims[1].evidence[0]"
+        }
+      ]
+    }
+  ],
+  "budgets": [
+    {
+      "context_window": 32768,
+      "cushion": 4915,
+      "fixed_input": 719,
+      "evidence_tokens": 1875,
+      "evidence_kept": 8,
+      "evidence_dropped": 0,
+      "output_cap": 8192
+    }
+  ],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "models_used": [
+    "gemini-3.5-flash"
+  ],
+  "prompt_version": "writer_v1+repair_v1",
+  "evidence_used": [
+    "SC-SAHA-2025:p52:0",
+    "SC-SAHA-2025:p57:0",
+    "SEC-POLICY-SYNTH:7",
+    "UGC-MH-POLICY:p27:1",
+    "SC-SAHA-2025:p54:0",
+    "UGC-MH-POLICY:p24:0",
+    "SC-SAHA-2025:p55:0",
+    "UGC-MH-POLICY:p17:1"
+  ],
+  "sources": {
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    },
+    "SC-SAHA-2025": {
+      "title": "Sukdeb Saha v. State of Andhra Pradesh, Criminal Appeal arising from SLP (Crl.) Diary No. 18489/2024, Judgment dated 25 July 2025",
+      "issuer": "Supreme Court of India",
+      "date": "2025-07-25",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Judgement_25-Jul-2025.pdf",
+      "verification": "verified_live",
+      "sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb"
+    }
+  }
+}

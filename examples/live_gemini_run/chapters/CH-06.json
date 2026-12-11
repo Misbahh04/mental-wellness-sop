@@ -1,0 +1,149 @@
+{
+  "chapter_id": "CH-06",
+  "kind": "static",
+  "input_hash": "f3701dac5559f3c21dc17030c553eddec738a5233432cf4c77b7c7c2d8395fed",
+  "draft": {
+    "chapter_id": "CH-06",
+    "title": "Helpline and Emergency Contact Directory",
+    "purpose": "Verified national numbers first, then campus contacts. Campus contacts belong to a SYNTHETIC institution and must be replaced with the real institution's verified numbers before any operational use.",
+    "sections": [
+      {
+        "heading": "1. National emergency number (police, fire, ambulance): 112 (Emergency Re",
+        "body": "National emergency number (police, fire, ambulance): 112 (Emergency Response Support System).",
+        "claim_ids": [
+          "S1"
+        ]
+      },
+      {
+        "heading": "2. Tele-MANAS national tele-mental-health helpline (toll-free): 14416 or ",
+        "body": "Tele-MANAS national tele-mental-health helpline (toll-free): 14416 or 1-800-891-4416.",
+        "claim_ids": [
+          "S2"
+        ]
+      },
+      {
+        "heading": "3. Campus Security Control Room (24x7, alerts the on-call CRT): internal ",
+        "body": "Campus Security Control Room (24x7, alerts the on-call CRT): internal extension 2100 (SYNTHETIC).",
+        "claim_ids": [
+          "S3"
+        ]
+      },
+      {
+        "heading": "4. Campus Medical Centre (24x7, ambulance on standby): internal extension",
+        "body": "Campus Medical Centre (24x7, ambulance on standby): internal extension 2200 (SYNTHETIC).",
+        "claim_ids": [
+          "S4"
+        ]
+      },
+      {
+        "heading": "5. Counselling Centre: internal extension 2150 (SYNTHETIC), 09:00-18:00 w",
+        "body": "Counselling Centre: internal extension 2150 (SYNTHETIC), 09:00-18:00 working days; after hours via the Control Room.",
+        "claim_ids": [
+          "S5"
+        ]
+      }
+    ],
+    "procedure_steps": [],
+    "operational_fields": {},
+    "claims": [
+      {
+        "claim_id": "S1",
+        "text": "National emergency number (police, fire, ambulance): 112 (Emergency Response Support System).",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "ERSS-112:0",
+            "source_id": "ERSS-112",
+            "locator": "ERSS 112 page",
+            "quote": "Government of India has notified 112 as a pan-India, single, internationally recognized number for various emergencies"
+          }
+        ]
+      },
+      {
+        "claim_id": "S2",
+        "text": "Tele-MANAS national tele-mental-health helpline (toll-free): 14416 or 1-800-891-4416.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "TELE-MANAS:0",
+            "source_id": "TELE-MANAS",
+            "locator": "Home page, helpline numbers",
+            "quote": "Dial the Toll-Free numbers below to get in touch with our Counsellor: 14416 OR 1-800 891 4416"
+          }
+        ]
+      },
+      {
+        "claim_id": "S3",
+        "text": "Campus Security Control Room (24x7, alerts the on-call CRT): internal extension 2100 (SYNTHETIC).",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2.4",
+            "quote": "Internal crisis line: Campus Security Control Room, internal extension 2100 (synthetic), staffed 24x7"
+          }
+        ]
+      },
+      {
+        "claim_id": "S4",
+        "text": "Campus Medical Centre (24x7, ambulance on standby): internal extension 2200 (SYNTHETIC).",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2.6",
+            "quote": "Campus Medical Centre: internal extension 2200 (synthetic), staffed 24x7 with an ambulance on standby"
+          }
+        ]
+      },
+      {
+        "claim_id": "S5",
+        "text": "Counselling Centre: internal extension 2150 (SYNTHETIC), 09:00-18:00 working days; after hours via the Control Room.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2.5",
+            "quote": "Counselling Centre: internal extension 2150 (synthetic)"
+          }
+        ]
+      }
+    ],
+    "escalation_order": []
+  },
+  "issues": [],
+  "static_meta": {
+    "content_version": "1.0.0",
+    "reviewed_by": "SOP owner (synthetic review record)",
+    "reviewed_on": "2026-12-10"
+  },
+  "sources": {
+    "ERSS-112": {
+      "title": "One India, One Emergency Number - 112 (Emergency Response Support System)",
+      "issuer": "MyGov, Government of India",
+      "date": "2026-12-10",
+      "url": "https://www.mygov.in/task/make-reel-one-india-one-emergency-number-112/",
+      "verification": "verified_live",
+      "sha256": "6cf0530b213cb9e3d160bd11665c357beafcc1255b90f52603248e0daa8d4f88"
+    },
+    "TELE-MANAS": {
+      "title": "Tele MANAS (National Tele Mental Health Programme) official home page",
+      "issuer": "National Health Mission, Ministry of Health and Family Welfare, Government of India",
+      "date": "2026-11-25",
+      "url": "https://telemanas.mohfw.gov.in/home",
+      "verification": "verified_live",
+      "sha256": "c71f5ff8bd46133156b75d2885803393d2cb1f36e525a3f413cd3428f048349e"
+    },
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    }
+  }
+}

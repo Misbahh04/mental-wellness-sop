@@ -1,0 +1,342 @@
+{
+  "chapter_id": "CH-02",
+  "kind": "dynamic",
+  "input_hash": "88418bf5cc73e51309dfd57e4ed50f55056b483c0d491ed2d5ce730bc7134328",
+  "retrieval": {
+    "chapter_id": "CH-02",
+    "queries": [
+      "crisis response team members on call rota",
+      "institutions with 100 or more enrolled students appoint qualified counsellor psychologist social worker",
+      "student to counsellor ratio",
+      "Role that chairs the CRT crt chair role",
+      "Office that maintains the 24x7 rota on call rota owner",
+      "When the rota is published rota publication schedule",
+      "Internal extension of the 24x7 control room security control room extension",
+      "Legal/regulatory basis for appointing a counsellor counsellor requirement basis"
+    ],
+    "accepted": [
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:2",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 2. Crisis Response Team (CRT)",
+        "text": "## Section 2. Crisis Response Team (CRT)\n2.1 The Crisis Response Team consists of the Dean of Student Welfare (CRT Chair), the Lead Counsellor, the Campus Medical Officer, the Chief Warden, and the Head of Campus Security.\n2.2 One CRT member is on call at all times through the 24x7 on-call rota maintained by the Office of the Dean of Student Welfare. The rota is published every Monday by 10:00.\n2.3 The on-call CRT member must acknowledge a crisis alert within 10 minutes and reach the location within 20 minutes when on campus.\n2.4 Internal crisis line: Campus Security Control Room, internal extension 2100 (synthetic), staffed 24x7.\n2.5 Counselling Centre: internal extension 2150 (synthetic), open 09:00-18:00 on working days; outside these hours the on-call counsellor is reached through the Security Control Room.\n2.6 Campus Medical Centre: internal extension 2200 (synthetic), staffed 24x7 with an ambulance on standby.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 76.1312,
+        "rank": 1
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p51:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 51,
+        "locator": "p.51, Guideline I",
+        "text": "51 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \npronouncement as law declared by this Court under \nArticle 141, we hereby issue the following guidelines, \nwhich shall remain in force and be binding until such \ntime as appropriate legislation or regulatory \nframeworks are enacted by the competent authority. \nThe Guidelines are prescribed as under: \nI. All educational institutions shall adopt and \nimplement a uniform mental health policy, \ndrawing cues from the UMMEED Draft \nGuidelines, the MANODARPAN initiative, and \nthe National Suicide Prevention Strategy. This \npolicy shall be reviewed and updated annually \nand made publicly accessible on institutional \nwebsites and notice boards of the institutes. \nII. All educational institutions with 100 or more \nenrolled students shall appoint/engage at least \none qualified counsellor, psychologist, or social \nworker with demonstrable training in child and \nadolescent mental health. Institutions with \nfewer students shall establish formal referral \nlinkages with external mental health \nprofessionals.",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 56.0571,
+        "rank": 2
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p20:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 20,
+        "locator": "p.20",
+        "text": "ng management plans and \npreparing for further referral to an MHE, whenever needed. The MHWBC shall operate on \nstandardized and systematic methods within the relevant provisions of institutional policies to \nprovide requisite support especially to students. \n1 qualified clinical psychologist/ psychologist/ mental health professional for any educational \ninstitution where 100 or more students are enrolled may be considered. Currently, a ratio of 1 \nmental health professional/ psychologist per 500 students at the higher education institutes may \nbe considered. \nThe following educational qualifications, along with a year of work experience with \nadolescents and youth, for Mental Health Professionals may be considered: \n● Psychologist \n● Qualification: M.A./M.Sc. in Psychology/ Clinical/ Counselling Psychology / \nPhD in Psychology \n● Role: Psychosocial support, individual and group counselling \n \n● Clinical Psychologist \n● Qualification: M.Phil. in Clinical Psychology \n● Registration: Rehabilitation Council of India (RCI) \n● Role: Psychological assessments, psychotherapy, supervision of counsellors. \n \n● Psychiatric Social Worker (PSW) \n● Qualification: M.Phil. in Psychiatric Social W",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 43.7418,
+        "rank": 3
+      },
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:3",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 3. Emergency response sequence (canonical)",
+        "text": "## Section 3. Emergency response sequence (canonical)\n3.1 In any situation involving imminent risk to life, staff must follow this order without exception:\n (1) ENSURE_SAFETY: stay with the student, remove immediate means of harm if safe to do so, and do not leave the student alone.\n (2) CALL_EMERGENCY: call the national emergency number 112 and the Campus Medical Centre for medical response and transport.\n (3) ALERT_CRT: alert the on-call CRT member through the Security Control Room.\n (4) NOTIFY_COUNSELLOR: the CRT member engages the Lead Counsellor or on-call counsellor for psychological support and Tele-MANAS linkage.\n (5) NOTIFY_FAMILY: the CRT Chair or delegate informs the student's emergency contact or nominated representative.\n (6) DOCUMENT_AND_REPORT: the incident is recorded in the confidential incident register within 24 hours.\n3.2 No disciplinary, academic or administrative step may precede steps (1) to (3).\n3.3 Where there is no imminent risk to life, staff begin at step (3).",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 26.5561,
+        "rank": 4
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p52:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 52,
+        "locator": "p.52, Guideline III",
+        "text": "52 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nIII. All educational institutions shall ensure \noptimal student-to-counsellor ratios. \nDedicated mentors or counsellors shall be \nassigned to smaller batches of students, \nespecially during examination periods and \nacademic transitions, to provide consistent, \ninformal, and confidential support. \nIV. All educational institutions, more particularly \nthe coaching institutes/centres, shall, as far as \npossible, refrain from engaging in batch \nsegregation based on academic performance, \npublic shaming, or assignment of academic \ntargets disproportionate to students’ \ncapacities. \nV. All educational institutions shall establish \nwritten protocols for immediate referral to \nmental health services, local hospitals, and \nsuicide prevention helplines. Suicide helpline \nnumbers, including Tele-MANAS and other \nnational services, shall be prominently \ndisplayed in hostels, classrooms, common \nareas, and on websites in large and legible \nprint.",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 20.3781,
+        "rank": 5
+      },
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:8",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 8. Review",
+        "text": "## Section 8. Review\n8.1 This SOP is reviewed annually by the CRT and after every critical incident.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 19.2193,
+        "rank": 6
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p21:0",
+        "source_id": "UGC-MH-POLICY",
+        "page": 21,
+        "locator": "p.21",
+        "text": "19 \n● Role: Psychosocial case management, community linkage, and student-family \ncoordination, supervision of Social Work Counsellors \n \n \n● Psychiatric Nursing (Psy N) \n● Qualification: M.Sc. in Psychiatric Nursing \n● Registration: Indian Nursing Council (INC) \n● Role: Care Counselling & case management , supervision of Nursing \nCounsellors \n● Psychiatrist \n● Qualification: MD/DNB in Psychiatry \n● Registration: National Medical Commission (NMC) \n● Role: Diagnostic confirmation, pharmacological/non-pharmacological support, \nmedical supervision.",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 17.9803,
+        "rank": 7
+      },
+      {
+        "chunk_id": "SC-SAHA-2025:p54:0",
+        "source_id": "SC-SAHA-2025",
+        "page": 54,
+        "locator": "p.54, Guideline IX",
+        "text": "54 \nCrl. Appeal @SLP (Crl.) No (s). 6378 of 2024 \nprevention of incidents involving sexual \nassault, harassment, ragging, and bullying on \nthe basis of caste, class, gender, sexual \norientation, disability, religion, or ethnicity. \nEvery such institution shall constitute an \ninternal committee or designated authority \nempowered to take immediate action on \ncomplaints and provide psycho-social support \nto victims. Institutions shall also maintain zero \ntolerance for retaliatory actions against \ncomplainants or whistle-blowers. In all such \ncases, immediate referral to trained mental \nhealth professionals must be ensured, and the \nstudent's safety, physical and psychological, \nshall be prioritised. Failure to take timely or \nadequate action in such cases, especially \nwhere such neglect contributes to a student’s \nself-harm or suicide, shall be treated as \ninstitutional culpability, making the \nadministration liable to regulatory and legal \nconsequences. \nIX. All educational Institutions shall regularly \norganise sensitisation programmes (physical \nand/or online) for parents and guardians on",
+        "source_sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb",
+        "score": 17.1139,
+        "rank": 8
+      }
+    ],
+    "excluded": [],
+    "conflicts": [],
+    "abstain": false,
+    "abstain_reason": ""
+  },
+  "draft": {
+    "chapter_id": "CH-02",
+    "title": "Crisis Response Team, Roles and On-call Rota",
+    "purpose": "Define the Crisis Response Team (CRT) membership, role responsibilities, 24x7 on-call rota administration, response-time standards, and mandatory contact channels for mental health crises.",
+    "sections": [
+      {
+        "heading": "Crisis Response Team Composition and Roles",
+        "body": "The Crisis Response Team (CRT) is the central operational body responsible for managing student mental health crises. The CRT consists of the Dean of Student Welfare (who serves as CRT Chair), the Lead Counsellor, the Campus Medical Officer, the Chief Warden, and the Head of Campus Security. Pursuant to regulatory and judicial mandates, institutions with 100 or more enrolled students must engage qualified mental health professionals to ensure adequate clinical support.",
+        "claim_ids": [
+          "C1",
+          "C4"
+        ]
+      },
+      {
+        "heading": "On-Call Rota and Publication Schedule",
+        "body": "To ensure continuous coverage, one CRT member is on call at all times. The 24x7 on-call rota is maintained by the Office of the Dean of Student Welfare and is published every Monday by 10:00. The on-call member acts as the primary point of contact for crisis escalations during their shift.",
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "heading": "Response-Time Standards and Communication Channels",
+        "body": "The primary internal crisis contact channel is the Campus Security Control Room at internal extension 2100, which is staffed 24x7. The Counselling Centre operates at internal extension 2150 (09:00-18:00 on working days), after which the on-call counsellor is contacted via the Security Control Room. The Campus Medical Centre operates at extension 2200 with an ambulance on standby. Upon receiving an emergency alert, the on-call CRT member must acknowledge the alert within 10 minutes and arrive at the campus location within 20 minutes.",
+        "claim_ids": [
+          "C2",
+          "C3"
+        ]
+      }
+    ],
+    "procedure_steps": [
+      {
+        "step": 1,
+        "action": "Ensure immediate safety by staying with the student, removing immediate means of harm if safe to do so, and not leaving the student alone.",
+        "owner_role": "First Responder",
+        "time_limit": "Immediate",
+        "action_code": "ENSURE_SAFETY",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Call national emergency services (112) and the Campus Medical Centre (extension 2200) for medical response and emergency transport.",
+        "owner_role": "First Responder",
+        "time_limit": "Immediate",
+        "action_code": "CALL_EMERGENCY",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "Alert the on-call CRT member via the 24x7 Security Control Room at internal extension 2100.",
+        "owner_role": "Security Control Room Operator",
+        "time_limit": "10 minutes",
+        "action_code": "ALERT_CRT",
+        "claim_ids": [
+          "C2",
+          "C3",
+          "C5"
+        ]
+      },
+      {
+        "step": 4,
+        "action": "Engage the Lead Counsellor or on-call counsellor for psychological support and Tele-MANAS helpline linkage.",
+        "owner_role": "On-call CRT Member",
+        "time_limit": "20 minutes",
+        "action_code": "NOTIFY_COUNSELLOR",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "step": 5,
+        "action": "Inform the student's emergency contact or nominated representative regarding the situation.",
+        "owner_role": "Dean of Student Welfare (CRT Chair)",
+        "time_limit": "Promptly following clinical stabilization",
+        "action_code": "NOTIFY_FAMILY",
+        "claim_ids": [
+          "C5"
+        ]
+      },
+      {
+        "step": 6,
+        "action": "Document the details of the crisis event in the confidential incident register.",
+        "owner_role": "On-call CRT Member",
+        "time_limit": "24 hours",
+        "action_code": "DOCUMENT_AND_REPORT",
+        "claim_ids": [
+          "C5"
+        ]
+      }
+    ],
+    "operational_fields": {
+      "crt_chair_role": "Dean of Student Welfare",
+      "on_call_rota_owner": "Office of the Dean of Student Welfare",
+      "rota_publication_schedule": "Every Monday by 10:00",
+      "security_control_room_extension": "2100",
+      "counsellor_requirement_basis": "Supreme Court Guidelines (SC-SAHA-2025 Guideline II) requiring institutions with 100 or more students to engage at least one qualified counsellor"
+    },
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "The Crisis Response Team is composed of the Dean of Student Welfare (CRT Chair), the Lead Counsellor, the Campus Medical Officer, the Chief Warden, and the Head of Campus Security.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2. Crisis Response Team (CRT)",
+            "quote": "The Crisis Response Team consists of the Dean of Student Welfare (CRT Chair), the Lead Counsellor, the Campus Medical Officer, the Chief Warden, and the Head of Campus Security."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "One CRT member is on call at all times via a 24x7 rota managed by the Office of the Dean of Student Welfare published every Monday by 10:00, requiring acknowledgement within 10 minutes and arrival within 20 minutes when on campus.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2. Crisis Response Team (CRT)",
+            "quote": "One CRT member is on call at all times through the 24x7 on-call rota maintained by the Office of the Dean of Student Welfare. The rota is published every Monday by 10:00."
+          },
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2. Crisis Response Team (CRT)",
+            "quote": "The on-call CRT member must acknowledge a crisis alert within 10 minutes and reach the location within 20 minutes when on campus."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "The internal crisis line operates through the Campus Security Control Room at extension 2100, available 24x7.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:2",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 2. Crisis Response Team (CRT)",
+            "quote": "Internal crisis line: Campus Security Control Room, internal extension 2100 (synthetic), staffed 24x7."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "text": "Educational institutions with 100 or more enrolled students are required to appoint or engage at least one qualified counsellor, psychologist, or mental health professional.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p51:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "p.51, Guideline I",
+            "quote": "II. All educational institutions with 100 or more \nenrolled students shall appoint/engage at least \none qualified counsellor, psychologist, or social \nworker with demonstrable training in child and \nadolescent mental health."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "text": "Staff must execute crisis response strictly adhering to the canonical sequence: ENSURE_SAFETY, CALL_EMERGENCY, ALERT_CRT, NOTIFY_COUNSELLOR, NOTIFY_FAMILY, and DOCUMENT_AND_REPORT.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:3",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 3. Emergency response sequence (canonical)",
+            "quote": "In any situation involving imminent risk to life, staff must follow this order without exception:"
+          }
+        ]
+      }
+    ],
+    "escalation_order": [
+      "ENSURE_SAFETY",
+      "CALL_EMERGENCY",
+      "ALERT_CRT",
+      "NOTIFY_COUNSELLOR",
+      "NOTIFY_FAMILY",
+      "DOCUMENT_AND_REPORT"
+    ]
+  },
+  "issues": [],
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "task": "write",
+      "model": "gemini-3.5-flash",
+      "finish_reason": "stop",
+      "provider_attempts": 1,
+      "issues": []
+    }
+  ],
+  "budgets": [
+    {
+      "context_window": 32768,
+      "cushion": 4915,
+      "fixed_input": 809,
+      "evidence_tokens": 1961,
+      "evidence_kept": 8,
+      "evidence_dropped": 0,
+      "output_cap": 8192
+    }
+  ],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "models_used": [
+    "gemini-3.5-flash"
+  ],
+  "prompt_version": "writer_v1+repair_v1",
+  "evidence_used": [
+    "SEC-POLICY-SYNTH:2",
+    "SC-SAHA-2025:p51:0",
+    "UGC-MH-POLICY:p20:1",
+    "SEC-POLICY-SYNTH:3",
+    "SC-SAHA-2025:p52:0",
+    "SEC-POLICY-SYNTH:8",
+    "UGC-MH-POLICY:p21:0",
+    "SC-SAHA-2025:p54:0"
+  ],
+  "sources": {
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    },
+    "SC-SAHA-2025": {
+      "title": "Sukdeb Saha v. State of Andhra Pradesh, Criminal Appeal arising from SLP (Crl.) Diary No. 18489/2024, Judgment dated 25 July 2025",
+      "issuer": "Supreme Court of India",
+      "date": "2025-07-25",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Judgement_25-Jul-2025.pdf",
+      "verification": "verified_live",
+      "sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb"
+    }
+  }
+}

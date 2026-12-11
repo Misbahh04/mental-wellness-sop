@@ -1,0 +1,740 @@
+{
+  "run": {
+    "run_id": "live2",
+    "created": "2026-12-10T14:44:52+00:00",
+    "updated": "2026-12-11T13:44:14+00:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "plan_version": "1.0.0",
+    "prompt_version": "writer_v1+repair_v1",
+    "rubric_version": "1.0.0",
+    "faults": [],
+    "phase": "audited",
+    "chapters": {
+      "CH-01": {
+        "chapter_id": "CH-01",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "f81b0548cbc1f68faa655aebc5b30cd166b6bfef458c2a62befbb7a21eca40d8",
+        "artifact_hash": "cb2f46c27d9aa1ca0ae5ea1d531ae70b4253c3e8404a32c3ebbc8b4fce9a0528",
+        "artifact_path": "chapters\\CH-01.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-02": {
+        "chapter_id": "CH-02",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "88418bf5cc73e51309dfd57e4ed50f55056b483c0d491ed2d5ce730bc7134328",
+        "artifact_hash": "4b4d60bda328fee07758a38cf24df473ae909aefbf7dc9b90b9612f9d5798a04",
+        "artifact_path": "chapters\\CH-02.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-03": {
+        "chapter_id": "CH-03",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "7fe132edf73407143da80d746f7521c5eaa4059905c6fe63dcadbc465ef33459",
+        "artifact_hash": "7eda6666cb79fbc118d7264738bb1d34051f64ae9488474ea19a2b1be3dac30a",
+        "artifact_path": "chapters\\CH-03.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-04": {
+        "chapter_id": "CH-04",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "3bd4a98d1b4b1a06ac5c1bee7a14a68bb682aaf81bd3bb8221864147dac3791a",
+        "artifact_hash": "d8ee7d9463cbb374221c2bf38d81e4511998e73d836591f333650dcf4e5d96f1",
+        "artifact_path": "chapters\\CH-04.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-05": {
+        "chapter_id": "CH-05",
+        "kind": "static",
+        "status": "STATIC",
+        "audit": "PASS",
+        "attempts": 0,
+        "repairs": 0,
+        "input_hash": "30cc766d7f5e0b35ebe79b6df968eafb48ae6b426b571d77ed192a0d253cd5e0",
+        "artifact_hash": "a7bb0f368c5b55a689250c27e95ab287ba17a17f49312699e1bf4dda871f66a8",
+        "artifact_path": "chapters\\CH-05.json",
+        "issues": [],
+        "note": "assembled from canonical static source",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-06": {
+        "chapter_id": "CH-06",
+        "kind": "static",
+        "status": "STATIC",
+        "audit": "PASS",
+        "attempts": 0,
+        "repairs": 0,
+        "input_hash": "f3701dac5559f3c21dc17030c553eddec738a5233432cf4c77b7c7c2d8395fed",
+        "artifact_hash": "dbe55e0ee0ab2e2649663185cf37be379857e14eede252da38d155f5b94e16d4",
+        "artifact_path": "chapters\\CH-06.json",
+        "issues": [],
+        "note": "assembled from canonical static source",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-07": {
+        "chapter_id": "CH-07",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "c941b8f672a119b08ba2ea3a7463e34c47ffed39d2cb68da0acff6625dd6d8a4",
+        "artifact_hash": "ac38641caaa7e014d70cc7505bc11ab8fbd326321be93f0759d04c842173893a",
+        "artifact_path": "chapters\\CH-07.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-08": {
+        "chapter_id": "CH-08",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "51c95a9c00137d3f0c4bea799759ac3465b054311228db32aacd84790995c601",
+        "artifact_hash": "e8b6b8e9476f50ad1344421795f2b9e05f6cdcd8f166de012201f75513dbe508",
+        "artifact_path": "chapters\\CH-08.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      },
+      "CH-09": {
+        "chapter_id": "CH-09",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "a000ba131740395d2befe0ee4fd4fcc576e26297948a6b211b2d8be9a4ccb484",
+        "artifact_hash": "39fa08cf037f0a51e3bd7ec5161b4241139e14da6ac6a40e4d773fe6b4278fc7",
+        "artifact_path": "chapters\\CH-09.json",
+        "issues": [
+          {
+            "code": "WEAK_AUTHORITY",
+            "severity": "soft",
+            "message": "regulatory claim rests on tier-4 source SEC-POLICY-SYNTH",
+            "path": "claims[1].evidence[0]"
+          }
+        ],
+        "note": "schema-valid; validation clean",
+        "score": 92.5,
+        "gates_failed": []
+      },
+      "CH-10": {
+        "chapter_id": "CH-10",
+        "kind": "dynamic",
+        "status": "ACCEPTED",
+        "audit": "PASS",
+        "attempts": 1,
+        "repairs": 0,
+        "input_hash": "64da27d5b8dea6fb732bd8b77e7db7afb23159c9aa3b20b81422fdf8919aa8ee",
+        "artifact_hash": "e52ca436fa8a718f6b1de48a27ed1803a02e21220a0cc434f315542202217a08",
+        "artifact_path": "chapters\\CH-10.json",
+        "issues": [],
+        "note": "schema-valid; validation clean",
+        "score": 100.0,
+        "gates_failed": []
+      }
+    },
+    "publication": {
+      "status": "PUBLISHED",
+      "reasons": [],
+      "aggregate_score_informational": 99.2,
+      "chapters_passing": 10,
+      "chapters_total": 10,
+      "decided_at": "2026-12-11T13:44:14+00:00"
+    }
+  },
+  "audits": {
+    "CH-01": {
+      "chapter_id": "CH-01",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "cb2f46c27d9aa1ca0ae5ea1d531ae70b4253c3e8404a32c3ebbc8b4fce9a0528",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-02": {
+      "chapter_id": "CH-02",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "4b4d60bda328fee07758a38cf24df473ae909aefbf7dc9b90b9612f9d5798a04",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-03": {
+      "chapter_id": "CH-03",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "7eda6666cb79fbc118d7264738bb1d34051f64ae9488474ea19a2b1be3dac30a",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-04": {
+      "chapter_id": "CH-04",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "d8ee7d9463cbb374221c2bf38d81e4511998e73d836591f333650dcf4e5d96f1",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-05": {
+      "chapter_id": "CH-05",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "a7bb0f368c5b55a689250c27e95ab287ba17a17f49312699e1bf4dda871f66a8",
+      "score": 100.0,
+      "raw_points": 75,
+      "max_points": 75,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": null,
+          "weight": 15,
+          "applicable": false
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": null,
+          "weight": 10,
+          "applicable": false
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-06": {
+      "chapter_id": "CH-06",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "dbe55e0ee0ab2e2649663185cf37be379857e14eede252da38d155f5b94e16d4",
+      "score": 100.0,
+      "raw_points": 75,
+      "max_points": 75,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": null,
+          "weight": 15,
+          "applicable": false
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": null,
+          "weight": 10,
+          "applicable": false
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-07": {
+      "chapter_id": "CH-07",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "ac38641caaa7e014d70cc7505bc11ab8fbd326321be93f0759d04c842173893a",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-08": {
+      "chapter_id": "CH-08",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "e8b6b8e9476f50ad1344421795f2b9e05f6cdcd8f166de012201f75513dbe508",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    },
+    "CH-09": {
+      "chapter_id": "CH-09",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "39fa08cf037f0a51e3bd7ec5161b4241139e14da6ac6a40e4d773fe6b4278fc7",
+      "score": 92.5,
+      "raw_points": 92.5,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 7.5,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [
+        {
+          "code": "WEAK_AUTHORITY",
+          "severity": "soft",
+          "message": "regulatory claim rests on tier-4 source SEC-POLICY-SYNTH",
+          "path": "claims[1].evidence[0]"
+        }
+      ],
+      "passed": true
+    },
+    "CH-10": {
+      "chapter_id": "CH-10",
+      "audit": "PASS",
+      "rubric_version": "1.0.0",
+      "input_artifact_hash": "e52ca436fa8a718f6b1de48a27ed1803a02e21220a0cc434f315542202217a08",
+      "score": 100.0,
+      "raw_points": 100,
+      "max_points": 100,
+      "parameters": {
+        "P1_STRUCTURE": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P2_REQUIRED_FIELDS": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P3_EVIDENCE_COVERAGE": {
+          "points": 20,
+          "weight": 20,
+          "applicable": true
+        },
+        "P4_CITATION_INTEGRITY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P5_SAFETY": {
+          "points": 15,
+          "weight": 15,
+          "applicable": true
+        },
+        "P6_CONSISTENCY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P7_ACTIONABILITY": {
+          "points": 10,
+          "weight": 10,
+          "applicable": true
+        },
+        "P8_CLARITY": {
+          "points": 5,
+          "weight": 5,
+          "applicable": true
+        }
+      },
+      "gates_failed": [],
+      "conflicts": [],
+      "issues": [],
+      "passed": true
+    }
+  }
+}

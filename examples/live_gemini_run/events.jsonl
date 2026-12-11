@@ -1,0 +1,30 @@
+{"ts": "2026-12-10T14:44:52+00:00", "event": "generate_start", "provider": "gemini", "model": "gemini-3.5-flash", "faults": []}
+{"ts": "2026-12-10T14:44:52+00:00", "event": "chapter_done", "chapter": "CH-05", "status": "STATIC"}
+{"ts": "2026-12-10T14:44:52+00:00", "event": "chapter_done", "chapter": "CH-06", "status": "STATIC"}
+{"ts": "2026-12-10T14:44:52+00:00", "event": "retrieved", "chapter": "CH-01", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-10T14:45:15+00:00", "event": "chapter_done", "chapter": "CH-01", "status": "ACCEPTED"}
+{"ts": "2026-12-10T14:45:15+00:00", "event": "retrieved", "chapter": "CH-02", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-10T14:47:19+00:00", "event": "chapter_done", "chapter": "CH-02", "status": "ACCEPTED"}
+{"ts": "2026-12-10T14:47:19+00:00", "event": "retrieved", "chapter": "CH-03", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-10T14:47:42+00:00", "event": "chapter_done", "chapter": "CH-03", "status": "ACCEPTED"}
+{"ts": "2026-12-10T14:47:42+00:00", "event": "retrieved", "chapter": "CH-04", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-10T14:48:26+00:00", "event": "chapter_done", "chapter": "CH-04", "status": "ACCEPTED"}
+{"ts": "2026-12-10T14:48:26+00:00", "event": "retrieved", "chapter": "CH-07", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "resume", "faults": []}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "generate_start", "provider": "gemini", "model": "gemini-3.5-flash", "faults": []}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-05", "input_hash": "30cc766d7f5e"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-06", "input_hash": "f3701dac5559"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-01", "input_hash": "f81b0548cbc1"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-02", "input_hash": "88418bf5cc73"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-03", "input_hash": "7fe132edf734"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "chapter_reused", "chapter": "CH-04", "input_hash": "3bd4a98d1b4b"}
+{"ts": "2026-12-11T13:39:12+00:00", "event": "retrieved", "chapter": "CH-07", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-11T13:41:00+00:00", "event": "chapter_done", "chapter": "CH-07", "status": "ACCEPTED"}
+{"ts": "2026-12-11T13:41:00+00:00", "event": "retrieved", "chapter": "CH-08", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-11T13:42:04+00:00", "event": "chapter_done", "chapter": "CH-08", "status": "ACCEPTED"}
+{"ts": "2026-12-11T13:42:04+00:00", "event": "retrieved", "chapter": "CH-09", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-11T13:43:19+00:00", "event": "chapter_done", "chapter": "CH-09", "status": "ACCEPTED"}
+{"ts": "2026-12-11T13:43:19+00:00", "event": "retrieved", "chapter": "CH-10", "accepted": 8, "excluded": [], "conflicts": [], "abstain": false}
+{"ts": "2026-12-11T13:44:13+00:00", "event": "chapter_done", "chapter": "CH-10", "status": "ACCEPTED"}
+{"ts": "2026-12-11T13:44:13+00:00", "event": "audit_start", "chapters": "all", "consistency": {}}
+{"ts": "2026-12-11T13:44:14+00:00", "event": "publication", "status": "PUBLISHED", "reasons": [], "aggregate_score_informational": 99.2, "chapters_passing": 10, "chapters_total": 10, "decided_at": "2026-12-11T13:44:14+00:00"}

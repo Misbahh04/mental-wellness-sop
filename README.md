@@ -65,6 +65,9 @@ sop run --provider gemini --run-id live1                         # gemini-3.5-fl
 sop run --provider gemini --run-id live-s3 --scenario section3   # the same fault injection, applied around the real model
 ```
 
+A real Gemini run (free tier, interrupted by the daily quota and finished with `sop resume`) is kept in
+[examples/live_gemini_run/](examples/README.md): **PUBLISHED**, nine chapters at 100 and CH-09 at 92.5.
+
 ## Layout
 
 | Path | Contents |
@@ -74,6 +77,7 @@ sop run --provider gemini --run-id live-s3 --scenario section3   # the same faul
 | `prompts/` | versioned writer and repair prompts |
 | `sop_pipeline/` | the code: `pipeline.py` orchestrator, `agents/`, `rag/`, `providers/`, `checkpoint.py`, `report.py`, `cli.py` |
 | `tests/` | unit + end-to-end tests, one per fault-injection requirement |
+| `examples/` | a complete live Gemini run (SOP, report, checkpoints, audits, raw responses) |
 
 ## Documentation
 
@@ -83,3 +87,4 @@ sop run --provider gemini --run-id live-s3 --scenario section3   # the same faul
 | [docs/DEVELOPER_MANUAL.md](docs/DEVELOPER_MANUAL.md) | code map, data flow, invariants, how to extend, test map, known limitations |
 | [docs/DESIGN.md](docs/DESIGN.md) | Section 1 answers: chapter plan, static/dynamic, agents, RAG, scoring contract, context/checkpoint/regeneration/continuation, CLI, ADRs |
 | [docs/SECTION3.md](docs/SECTION3.md) | Section 3 answers: run-state decisions, root-cause order, scoring and publication, metrics over 100 runs |
+| [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | shot list and rehearsed commands for the 2–3 minute demo video |

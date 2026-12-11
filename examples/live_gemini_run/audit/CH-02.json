@@ -1,0 +1,55 @@
+{
+  "chapter_id": "CH-02",
+  "audit": "PASS",
+  "rubric_version": "1.0.0",
+  "input_artifact_hash": "4b4d60bda328fee07758a38cf24df473ae909aefbf7dc9b90b9612f9d5798a04",
+  "score": 100.0,
+  "raw_points": 100,
+  "max_points": 100,
+  "parameters": {
+    "P1_STRUCTURE": {
+      "points": 10,
+      "weight": 10,
+      "applicable": true
+    },
+    "P2_REQUIRED_FIELDS": {
+      "points": 15,
+      "weight": 15,
+      "applicable": true
+    },
+    "P3_EVIDENCE_COVERAGE": {
+      "points": 20,
+      "weight": 20,
+      "applicable": true
+    },
+    "P4_CITATION_INTEGRITY": {
+      "points": 15,
+      "weight": 15,
+      "applicable": true
+    },
+    "P5_SAFETY": {
+      "points": 15,
+      "weight": 15,
+      "applicable": true
+    },
+    "P6_CONSISTENCY": {
+      "points": 10,
+      "weight": 10,
+      "applicable": true
+    },
+    "P7_ACTIONABILITY": {
+      "points": 10,
+      "weight": 10,
+      "applicable": true
+    },
+    "P8_CLARITY": {
+      "points": 5,
+      "weight": 5,
+      "applicable": true
+    }
+  },
+  "gates_failed": [],
+  "conflicts": [],
+  "issues": [],
+  "passed": true
+}

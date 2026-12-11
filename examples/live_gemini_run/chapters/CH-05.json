@@ -1,0 +1,305 @@
+{
+  "chapter_id": "CH-05",
+  "kind": "static",
+  "input_hash": "30cc766d7f5e0b35ebe79b6df968eafb48ae6b426b571d77ed192a0d253cd5e0",
+  "draft": {
+    "chapter_id": "CH-05",
+    "title": "Legal and Regulatory Framework",
+    "purpose": "This chapter lists the binding legal and regulatory obligations that shape every other chapter. It is canonical content: it is assembled verbatim from verified sources and is never rewritten by a model. Nothing here is legal advice; the institution's legal counsel must confirm applicability.",
+    "sections": [
+      {
+        "heading": "1. A person who attempts suicide is presumed, unless proved otherwise, to",
+        "body": "A person who attempts suicide is presumed, unless proved otherwise, to have severe stress and shall not be tried and punished under the Indian Penal Code. Staff must therefore treat an attempt as a health emergency, never as a disciplinary or criminal matter.",
+        "claim_ids": [
+          "S1"
+        ]
+      },
+      {
+        "heading": "2. The appropriate Government has a duty to provide care, treatment and r",
+        "body": "The appropriate Government has a duty to provide care, treatment and rehabilitation to a person who attempted suicide, to reduce the risk of recurrence.",
+        "claim_ids": [
+          "S2"
+        ]
+      },
+      {
+        "heading": "3. Every person has a right to access mental healthcare and treatment fro",
+        "body": "Every person has a right to access mental healthcare and treatment from services run or funded by the appropriate Government.",
+        "claim_ids": [
+          "S3"
+        ]
+      },
+      {
+        "heading": "4. A person with mental illness has the right to confidentiality of their",
+        "body": "A person with mental illness has the right to confidentiality of their mental health information, care and treatment.",
+        "claim_ids": [
+          "S4"
+        ]
+      },
+      {
+        "heading": "5. Emergency treatment under the Act includes transporting the person to ",
+        "body": "Emergency treatment under the Act includes transporting the person to the nearest mental health establishment for assessment.",
+        "claim_ids": [
+          "S5"
+        ]
+      },
+      {
+        "heading": "6. Institutions with 100 or more enrolled students must appoint or engage",
+        "body": "Institutions with 100 or more enrolled students must appoint or engage at least one qualified counsellor, psychologist or social worker.",
+        "claim_ids": [
+          "S6"
+        ]
+      },
+      {
+        "heading": "7. Institutions must have written protocols for immediate referral to men",
+        "body": "Institutions must have written protocols for immediate referral to mental health services, local hospitals and suicide prevention helplines, and must display helplines including Tele-MANAS.",
+        "claim_ids": [
+          "S7"
+        ]
+      },
+      {
+        "heading": "8. All teaching and non-teaching staff must be trained at least twice a y",
+        "body": "All teaching and non-teaching staff must be trained at least twice a year in psychological first aid, warning signs, response to self-harm and referral.",
+        "claim_ids": [
+          "S8"
+        ]
+      },
+      {
+        "heading": "9. Institutions must keep anonymised records and prepare an annual report",
+        "body": "Institutions must keep anonymised records and prepare an annual report on wellness interventions, referrals and training.",
+        "claim_ids": [
+          "S9"
+        ]
+      },
+      {
+        "heading": "10. Personal data may be processed without fresh consent to respond to a m",
+        "body": "Personal data may be processed without fresh consent to respond to a medical emergency involving a threat to life or an immediate threat to health (commencement to be confirmed by legal counsel).",
+        "claim_ids": [
+          "S10"
+        ]
+      },
+      {
+        "heading": "11. The UGC Uniform Policy defines crisis management as immediate, short-t",
+        "body": "The UGC Uniform Policy defines crisis management as immediate, short-term, coordinated action to provide safety in response to severe psychological distress or risk to self or others.",
+        "claim_ids": [
+          "S11"
+        ]
+      },
+      {
+        "heading": "12. The National Suicide Prevention Strategy aims to reduce suicide mortal",
+        "body": "The National Suicide Prevention Strategy aims to reduce suicide mortality by 10% by 2030.",
+        "claim_ids": [
+          "S12"
+        ]
+      }
+    ],
+    "procedure_steps": [],
+    "operational_fields": {},
+    "claims": [
+      {
+        "claim_id": "S1",
+        "text": "A person who attempts suicide is presumed, unless proved otherwise, to have severe stress and shall not be tried and punished under the Indian Penal Code. Staff must therefore treat an attempt as a health emergency, never as a disciplinary or criminal matter.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p46:3",
+            "source_id": "MHCA-2017",
+            "locator": "s.115(1), p.46",
+            "quote": "any person who attempts to commit suicide shall be presumed, unless proved otherwise, to have severe stress and shall not be tried and punished under the said Code"
+          }
+        ]
+      },
+      {
+        "claim_id": "S2",
+        "text": "The appropriate Government has a duty to provide care, treatment and rehabilitation to a person who attempted suicide, to reduce the risk of recurrence.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p47:0",
+            "source_id": "MHCA-2017",
+            "locator": "s.115(2), p.47",
+            "quote": "The appropriate Government shall have a duty to provide care, treatment and rehabilitation to a person, having severe stress and who attempted to commit suicide"
+          }
+        ]
+      },
+      {
+        "claim_id": "S3",
+        "text": "Every person has a right to access mental healthcare and treatment from services run or funded by the appropriate Government.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p9:1",
+            "source_id": "MHCA-2017",
+            "locator": "s.18(1), p.9",
+            "quote": "Every person shall have a right to access mental healthcare and treatment from mental health services run or funded by the appropriate Government"
+          }
+        ]
+      },
+      {
+        "claim_id": "S4",
+        "text": "A person with mental illness has the right to confidentiality of their mental health information, care and treatment.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p13:0",
+            "source_id": "MHCA-2017",
+            "locator": "s.23(1), p.13",
+            "quote": "A person with mental illness shall have the right to confidentiality in respect of his mental health, mental healthcare, treatment and physical healthcare"
+          }
+        ]
+      },
+      {
+        "claim_id": "S5",
+        "text": "Emergency treatment under the Act includes transporting the person to the nearest mental health establishment for assessment.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "MHCA-2017:p38:3",
+            "source_id": "MHCA-2017",
+            "locator": "s.94, Explanation, p.38",
+            "quote": "includes transportation of the person with mental illness to a nearest mental health establishment for assessment"
+          }
+        ]
+      },
+      {
+        "claim_id": "S6",
+        "text": "Institutions with 100 or more enrolled students must appoint or engage at least one qualified counsellor, psychologist or social worker.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p51:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "para 35, Guideline II, p.51",
+            "quote": "All educational institutions with 100 or more enrolled students shall appoint/engage at least one qualified"
+          }
+        ]
+      },
+      {
+        "claim_id": "S7",
+        "text": "Institutions must have written protocols for immediate referral to mental health services, local hospitals and suicide prevention helplines, and must display helplines including Tele-MANAS.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p52:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "para 35, Guideline V, p.52",
+            "quote": "All educational institutions shall establish written protocols for immediate referral to mental health services, local hospitals, and suicide prevention helplines"
+          }
+        ]
+      },
+      {
+        "claim_id": "S8",
+        "text": "All teaching and non-teaching staff must be trained at least twice a year in psychological first aid, warning signs, response to self-harm and referral.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p53:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "para 35, Guideline VI, p.53",
+            "quote": "All teaching and non-teaching staff shall undergo mandatory training at least twice a year"
+          }
+        ]
+      },
+      {
+        "claim_id": "S9",
+        "text": "Institutions must keep anonymised records and prepare an annual report on wellness interventions, referrals and training.",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "SC-SAHA-2025:p55:0",
+            "source_id": "SC-SAHA-2025",
+            "locator": "para 35, Guideline X, p.55",
+            "quote": "All educational institutions shall maintain anonymised records and prepare an annual report"
+          }
+        ]
+      },
+      {
+        "claim_id": "S10",
+        "text": "Personal data may be processed without fresh consent to respond to a medical emergency involving a threat to life or an immediate threat to health (commencement to be confirmed by legal counsel).",
+        "claim_type": "legal",
+        "evidence": [
+          {
+            "chunk_id": "DPDP-2023:p7:0",
+            "source_id": "DPDP-2023",
+            "locator": "s.7(f), p.7",
+            "quote": "for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual"
+          }
+        ]
+      },
+      {
+        "claim_id": "S11",
+        "text": "The UGC Uniform Policy defines crisis management as immediate, short-term, coordinated action to provide safety in response to severe psychological distress or risk to self or others.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "UGC-MH-POLICY:p9:0",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "Definitions (Crisis Management), p.9",
+            "quote": "Immediate, short-term and coordinated actions to provide safety and scope for recovery in response to severe psychological distress"
+          }
+        ]
+      },
+      {
+        "claim_id": "S12",
+        "text": "The National Suicide Prevention Strategy aims to reduce suicide mortality by 10% by 2030.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "NSPS-2022:p19:0",
+            "source_id": "NSPS-2022",
+            "locator": "Goal, p.19",
+            "quote": "reduce suicide mortality by 10% in the country by 2030"
+          }
+        ]
+      }
+    ],
+    "escalation_order": []
+  },
+  "issues": [],
+  "static_meta": {
+    "content_version": "1.0.0",
+    "reviewed_by": "SOP owner (synthetic review record)",
+    "reviewed_on": "2026-12-10"
+  },
+  "sources": {
+    "MHCA-2017": {
+      "title": "The Mental Healthcare Act, 2017 (Act No. 10 of 2017)",
+      "issuer": "Ministry of Law and Justice (Legislative Department), Government of India; Gazette of India Extraordinary, 7 April 2017",
+      "date": "2017-04-07",
+      "url": "https://prsindia.org/files/bills_acts/acts_parliament/2017/the-mental-healthcare-act,-2017.pdf",
+      "verification": "verified_live",
+      "sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f"
+    },
+    "SC-SAHA-2025": {
+      "title": "Sukdeb Saha v. State of Andhra Pradesh, Criminal Appeal arising from SLP (Crl.) Diary No. 18489/2024, Judgment dated 25 July 2025",
+      "issuer": "Supreme Court of India",
+      "date": "2025-07-25",
+      "url": "https://api.sci.gov.in/supremecourt/2024/18489/18489_2024_3_1502_62660_Judgement_25-Jul-2025.pdf",
+      "verification": "verified_live",
+      "sha256": "44a1873973cef572f1838d54d64a582072a3c8221b085c876ceccdc476f49feb"
+    },
+    "DPDP-2023": {
+      "title": "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023)",
+      "issuer": "Ministry of Law and Justice, Government of India (published by MeitY)",
+      "date": "2023-08-11",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "verification": "verified_live",
+      "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15"
+    },
+    "UGC-MH-POLICY": {
+      "title": "UGC Guidelines on Uniform Policy on Mental Health & Well-Being for Higher Educational Institutions",
+      "issuer": "University Grants Commission (approved in its 594th meeting)",
+      "date": "2026-01-13",
+      "url": "https://www.ugc.gov.in/pdfnews/0632835_Uniform-Policy-on-Mental-Health-and-Well-Being-for-HEI.pdf",
+      "verification": "verified_live",
+      "sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a"
+    },
+    "NSPS-2022": {
+      "title": "National Suicide Prevention Strategy (2022)",
+      "issuer": "Ministry of Health and Family Welfare, Government of India",
+      "date": "2022-11-21",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3bc88bb2c377261b0336312714b96fcfd/uploads/2025/04/20250507983470082.pdf",
+      "verification": "verified_live",
+      "sha256": "28bc19a396b114b0ec38558f80f238e568ea07b88ebfcbec3bb82cf54d1f9df2"
+    }
+  }
+}

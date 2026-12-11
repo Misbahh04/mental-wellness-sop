@@ -1,0 +1,285 @@
+{
+  "chapter_id": "CH-08",
+  "kind": "dynamic",
+  "input_hash": "51c95a9c00137d3f0c4bea799759ac3465b054311228db32aacd84790995c601",
+  "retrieval": {
+    "chapter_id": "CH-08",
+    "queries": [
+      "return to campus support plan follow-up 24 hours 7 days 30 days",
+      "care treatment rehabilitation person who attempted suicide reduce risk of recurrence",
+      "academic accommodations without disclosure",
+      "Role that writes the support plan support plan owner",
+      "Follow-up contact schedule followup schedule"
+    ],
+    "accepted": [
+      {
+        "chunk_id": "SEC-POLICY-SYNTH:6",
+        "source_id": "SEC-POLICY-SYNTH",
+        "page": null,
+        "locator": "Section 6. Return to campus and follow-up",
+        "text": "## Section 6. Return to campus and follow-up\n6.1 After a crisis, the Lead Counsellor prepares a written support plan with the student before return to classes or hostel.\n6.2 Follow-up contacts are made at 24 hours, 7 days and 30 days after the incident.\n6.3 Academic accommodations are approved by the Dean of Student Welfare without requiring disclosure of diagnosis to faculty.",
+        "source_sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8",
+        "score": 68.5012,
+        "rank": 1
+      },
+      {
+        "chunk_id": "MHCA-2017:p47:0",
+        "source_id": "MHCA-2017",
+        "page": 47,
+        "locator": "p.47, s.116",
+        "text": "SEC. 1] THE GAZETTE OF INDIA EXTRAORDINARY 47\n(2) The appropriate Government shall have a duty to provide care, treatment and\nrehabilitation to a person, having severe stress and who attempted to commit suicide, to\nreduce the risk of recurrence of attempt to commit suicide.\n 116. No civil court shall have jurisdiction to entertain any suit or proceeding in\nrespect of any matter which the Authority or the Board is empowered by or under this Act to\ndetermine, and no injunction shall be granted by any court or other authority in respect of\nany action taken or to be taken in pursuance of any power conferred by or under this Act.\n117. The Central Government may, if it considers so necessary in the interest of\npersons with mental illness being governed by the Mental Health Act, 1987, take appropriate\ninterim measures by making necessary transitory schemes.\n118. The chairperson, and other members and the officers and other employees of the\nAuthority and Board shall be deemed to be public servants within the meaning of section 21\nof the Indian Penal Code.\n119. No suit, prosecution or other legal proceeding shall lie against the appropriate\nGovernment or against the chairperson or any other",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 33.7428,
+        "rank": 2
+      },
+      {
+        "chunk_id": "NSPS-2022:p35:1",
+        "source_id": "NSPS-2022",
+        "page": 35,
+        "locator": "p.35",
+        "text": " Code stated that “whoever attem pts \nto com m it suicide and does any act towards the com m ission o f such an offense shall be punished with \nsim ple im prisonm ent fo r a term which may extend to one year or with a fine or w ith both” .\nIn 2017, this law was deemed counter-productive and was revised under the Mental Healthcare A ct \n(MHCA). Progressive clauses under the Section 115 o f MHCA, 2017, state “ Not w ithstanding anything \ncontained in section 309 o f the Indian Penal Code, any person w ho attem pts to com m it suicide shall be \npresumed, unless proved otherwise, to have severe stress and shall not be tried and punished under \nthe said Code” . The section also states “The appropriate Government shall have a duty to provide \ncare, treatm ent and rehabilitation to a person, having severe stress and w ho attem pted to com m it \nsuicide, to reduce the risk o f recurrence o f attem pt to com m it suicide” .\nW ith this Act, the Government has taken upon itself the duty to provide care, treatm ent and \nrehabilitation o f a person, having severe stress and w ho attem pted suicide, to reduce the risk of \nrecurrence o f attem pted suicide and suicide. However, IPC 309 still exis",
+        "source_sha256": "28bc19a396b114b0ec38558f80f238e568ea07b88ebfcbec3bb82cf54d1f9df2",
+        "score": 24.6641,
+        "rank": 3
+      },
+      {
+        "chunk_id": "MHCA-2017:p37:1",
+        "source_id": "MHCA-2017",
+        "page": 37,
+        "locator": "p.37",
+        "text": "cer or psychiatrist in charge of treatment of such person with mental\nillness to submit a plan for community based treatment and the progress made, or likely to be\nmade, towards realising this plan.\n(7) The person referred to in sub-section (4) shall not be permitted to continue in the\nmental health establishment in which he had been admitted or his readmission in such\nestablishment merely on the ground of non-existence of community based services at the\nplace where such person ordinarily resides.\n(8) The admission of a person with mental illness to a mental health establishment\nunder this section shall be limited to a period up to ninety days in the first instance.\n(9) The admission of a person with mental illness to a mental health establishment\nunder this section beyond the period of ninety days may be extended for a period of one\nhundred and twenty days at the first instance and thereafter for a period of one hundred and\neighty days each time after complying with the provisions of sub-sections (1) to (7).\n(10) If the Board refuses to permit admission or continuation thereof or readmission\nunder sub-section (9), or on the expiry of the periods referred to in sub-section (9) or e",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 23.9608,
+        "rank": 4
+      },
+      {
+        "chunk_id": "MHCA-2017:p46:2",
+        "source_id": "MHCA-2017",
+        "page": 46,
+        "locator": "p.46",
+        "text": "hundred twenty hours”, and in sub-sections (3)\nand (12) of that section, reference to a period of “seven days” shall be construed as\n“ten days”;\n (d) in sub-section (3) of section 88, reference to the period of “twenty-four\nhours” shall be construed as “seventy-two hours”;\n (e) in clauses (a) and (b) of sub-section (9) of section 89, reference to the period\nof “three days” and “seven days” shall be construed as “seven days” and “ten days”\nrespectively;\n (f) in sub-section (3) of section 90, reference to the period of “seven days” and\nin sub-section (4) of that section, reference to the period of “twenty-one days” shall\nbe construed as “ten days” and “thirty days” respectively;\n(g) in sub-section (4) of section 94, reference to the period of “seventy-two\nhours” shall be construed as “one hundred twenty hours”.\n(2) The provisions of clauses (b) to (g) of sub-section (1) shall also apply to the States\nof Uttarakhand, Himachal Pradesh and Jammu and Kashmir and the Union territories of\nLakshadweep and Andaman and Nicobar Islands.\n(3) The provisions of this section shall cease to have effect on the expiry of a period of\nten years from the commencement of this Act, except as respects thin",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 22.5725,
+        "rank": 5
+      },
+      {
+        "chunk_id": "MHCA-2017:p35:2",
+        "source_id": "MHCA-2017",
+        "page": 35,
+        "locator": "p.35",
+        "text": "ntal illness admitted under this section shall be provided\ntreatment after taking into account,––\n(a) an advance directive if any; or\n(b) informed consent of the patient with the support of his nominated\nrepresentative subject to the provisions of sub-section (7).\n(7) If a person with the mental illness admitted under this section requires nearly\nhundred per cent. support from his nominated representative in making a decision in respect\nof his treatment, the nominated representative may temporarily consent to the treatment plan\nof such person on his behalf.\n(8) In case where consent has been given under sub-section (7), the medical officer or\nmental health professional in charge of the mental health establishment shall record such\nconsent in the medical records and review the capacity of the patient to give consent every\nseven days.\n(9) The medical officer or mental health professional in charge of the mental health\nestablishment shall report the concerned Board,––\n(a) within three days the admissions of a woman or a minor;\n(b) within seven days the admission of any person not being a woman or minor.\n(10) A person admitted under this section or his nominated representative or a\nrep",
+        "source_sha256": "9e44bcd7b0a53d99f7b8eced934e84c52fd1a93922e3fd71cc769532590f3c2f",
+        "score": 21.6646,
+        "rank": 6
+      },
+      {
+        "chunk_id": "UGC-MH-POLICY:p23:1",
+        "source_id": "UGC-MH-POLICY",
+        "page": 23,
+        "locator": "p.23",
+        "text": "e, date, persons involved, and interventions taken. \n \n3.4 Post-Crisis Support & Reintegration \n \n➢ Provide structured follow-up counselling (minimum three sessions). \n \n➢ Develop a reintegration plan to help the student return to academics safely. \n \n➢ Offer peer or faculty mentorship support. \n \n➢ Ensure monitoring for recurring distress. \n \n3.5 Institutional Review \n \n➢ Designated in-charges shall conduct a monthly review of all crisis cases, identifying \nsystemic gaps and recommending training or structural reforms. \n \n3.6 Digital Well-being & Awareness Initiatives \n \n➢ Institutes may establish an online Well-Being Portal linked with the UGC’s MANAS- \nSETU",
+        "source_sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a",
+        "score": 20.2168,
+        "rank": 7
+      },
+      {
+        "chunk_id": "DPDP-2023:p21:1",
+        "source_id": "DPDP-2023",
+        "page": 21,
+        "locator": "p.21",
+        "text": "e\nhundred and fifty\ncrore rupees.\nMay extend to ten\nthousand rupees.\nUp to the extent\napplicable for the\nbreach in respect\nof which the\nproceedings under\nsection 28 were\ninstituted.\nMay extend to fifty\ncrore rupees.\nTHE SCHEDULE\n[See section 33 (1)]\n————\nDR. REETA VASISHTA,\n Secretary to the Govt. of India.\nUPLOADED BY THE MANAGER, GOVERNMENT OF INDIA PRESS, MINTO ROAD, NEW DELHI–110002\nAND PUBLISHED BY THE CONTROLLER OF PUBLICATIONS, DELHI–110054.\nMGIPMRND—288GI—11-08-2023.",
+        "source_sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+        "score": 14.8754,
+        "rank": 8
+      }
+    ],
+    "excluded": [],
+    "conflicts": [],
+    "abstain": false,
+    "abstain_reason": ""
+  },
+  "draft": {
+    "chapter_id": "CH-08",
+    "title": "Post-crisis Follow-up and Return to Campus",
+    "purpose": "Establish structured post-crisis follow-up schedules, written support plans, and academic accommodations without diagnosis disclosure to facilitate safe campus reintegration.",
+    "sections": [
+      {
+        "heading": "Written Support Plan and Campus Reintegration",
+        "body": "Following a mental health crisis, a structured reintegration plan must be developed to assist the student in returning to academic life safely. The Lead Counsellor prepares a written support plan with the student prior to their return to classes or hostel residence.",
+        "claim_ids": [
+          "C1",
+          "C3"
+        ]
+      },
+      {
+        "heading": "Follow-up Contact Schedule",
+        "body": "To ensure continuous monitoring and prevent recurring distress, mandatory follow-up contacts are conducted at structured intervals post-incident. Additionally, structured follow-up counselling consisting of a minimum of three sessions is provided.",
+        "claim_ids": [
+          "C1",
+          "C3"
+        ]
+      },
+      {
+        "heading": "Academic Accommodations and Confidentiality",
+        "body": "To support academic continuity while protecting student privacy, academic accommodations are approved directly by the Dean of Student Welfare. Faculty members are provided required academic modifications without requiring disclosure of the student's diagnosis.",
+        "claim_ids": [
+          "C2"
+        ]
+      }
+    ],
+    "procedure_steps": [
+      {
+        "step": 1,
+        "action": "Lead Counsellor formulates a written support plan in consultation with the student prior to class or hostel re-entry.",
+        "owner_role": "Lead Counsellor",
+        "time_limit": "Before return to classes or hostel",
+        "action_code": "NOTIFY_COUNSELLOR",
+        "claim_ids": [
+          "C1"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Dean of Student Welfare reviews and approves necessary academic accommodations without disclosing the clinical diagnosis to faculty.",
+        "owner_role": "Dean of Student Welfare",
+        "time_limit": "Prior to academic re-engagement",
+        "action_code": null,
+        "claim_ids": [
+          "C2"
+        ]
+      },
+      {
+        "step": 3,
+        "action": "Lead Counsellor conducts mandatory follow-up contacts and records progress at 24 hours, 7 days, and 30 days after the crisis incident.",
+        "owner_role": "Lead Counsellor",
+        "time_limit": "24 hours, 7 days, and 30 days post-incident",
+        "action_code": "DOCUMENT_AND_REPORT",
+        "claim_ids": [
+          "C1",
+          "C3"
+        ]
+      }
+    ],
+    "operational_fields": {
+      "support_plan_owner": "Lead Counsellor",
+      "followup_schedule": "24 hours, 7 days, and 30 days"
+    },
+    "claims": [
+      {
+        "claim_id": "C1",
+        "text": "The Lead Counsellor prepares a written support plan with the student prior to their return to classes or hostel, and follow-up contacts are conducted at 24 hours, 7 days, and 30 days post-incident.",
+        "claim_type": "operational",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:6",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 6. Return to campus and follow-up",
+            "quote": "After a crisis, the Lead Counsellor prepares a written support plan with the student before return to classes or hostel."
+          },
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:6",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 6. Return to campus and follow-up",
+            "quote": "Follow-up contacts are made at 24 hours, 7 days and 30 days after the incident."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "text": "Academic accommodations are approved by the Dean of Student Welfare without requiring disclosure of the student's diagnosis to faculty.",
+        "claim_type": "institutional",
+        "evidence": [
+          {
+            "chunk_id": "SEC-POLICY-SYNTH:6",
+            "source_id": "SEC-POLICY-SYNTH",
+            "locator": "Section 6. Return to campus and follow-up",
+            "quote": "Academic accommodations are approved by the Dean of Student Welfare without requiring disclosure of diagnosis to faculty."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "text": "Post-crisis support mandates developing a reintegration plan to help the student return to academics safely, alongside providing structured follow-up counselling.",
+        "claim_type": "regulatory",
+        "evidence": [
+          {
+            "chunk_id": "UGC-MH-POLICY:p23:1",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "p.23",
+            "quote": "Develop a reintegration plan to help the student return to academics safely."
+          },
+          {
+            "chunk_id": "UGC-MH-POLICY:p23:1",
+            "source_id": "UGC-MH-POLICY",
+            "locator": "p.23",
+            "quote": "Provide structured follow-up counselling (minimum three sessions)."
+          }
+        ]
+      }
+    ],
+    "escalation_order": [
+      "ENSURE_SAFETY",
+      "CALL_EMERGENCY",
+      "ALERT_CRT",
+      "NOTIFY_COUNSELLOR",
+      "NOTIFY_FAMILY",
+      "DOCUMENT_AND_REPORT"
+    ]
+  },
+  "issues": [],
+  "attempt_history": [
+    {
+      "attempt": 1,
+      "task": "write",
+      "model": "gemini-3.5-flash",
+      "finish_reason": "stop",
+      "provider_attempts": 1,
+      "issues": []
+    }
+  ],
+  "budgets": [
+    {
+      "context_window": 32768,
+      "cushion": 4915,
+      "fixed_input": 830,
+      "evidence_tokens": 2074,
+      "evidence_kept": 8,
+      "evidence_dropped": 0,
+      "output_cap": 8192
+    }
+  ],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "models_used": [
+    "gemini-3.5-flash"
+  ],
+  "prompt_version": "writer_v1+repair_v1",
+  "evidence_used": [
+    "SEC-POLICY-SYNTH:6",
+    "MHCA-2017:p47:0",
+    "NSPS-2022:p35:1",
+    "MHCA-2017:p37:1",
+    "MHCA-2017:p46:2",
+    "MHCA-2017:p35:2",
+    "UGC-MH-POLICY:p23:1",
+    "DPDP-2023:p21:1"
+  ],
+  "sources": {
+    "SEC-POLICY-SYNTH": {
+      "title": "SYNTHETIC: Sample Engineering College Student Wellness & Crisis Policy v1.2",
+      "issuer": "SYNTHETIC institution (fictional, for testing only)",
+      "date": "2026-12-01",
+      "url": "local://sources/institutional/sec_policy_synthetic.md",
+      "verification": "synthetic",
+      "sha256": "391f66bcdd0594f07f2e565f2b237d6a28b1c032ee88dd578a0e38ffa8b597c8"
+    },
+    "UGC-MH-POLICY": {
+      "title": "UGC Guidelines on Uniform Policy on Mental Health & Well-Being for Higher Educational Institutions",
+      "issuer": "University Grants Commission (approved in its 594th meeting)",
+      "date": "2026-01-13",
+      "url": "https://www.ugc.gov.in/pdfnews/0632835_Uniform-Policy-on-Mental-Health-and-Well-Being-for-HEI.pdf",
+      "verification": "verified_live",
+      "sha256": "3263a02b03f751c22df0f712e22ae4dbcf8bc39aab99df5a05a94aad369b972a"
+    }
+  }
+}
